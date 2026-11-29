@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-11-29T12:20:55.982923+00:00",
+    "last_synced": "2026-11-29T14:51:46.457941+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -13153,7 +13153,7 @@
         "winner": null
       },
       "utcDate": "2026-11-29T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -13186,11 +13186,11 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -13365,7 +13365,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 57084,
+          "name": "Guillaume Paradis",
+          "type": "REFEREE",
+          "nationality": "France"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
