@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-11-29T18:04:25.854984+00:00",
+    "last_synced": "2026-11-29T18:58:02.885531+00:00",
     "competition": "PD",
     "season": "2026-2027",
     "total_entries": 137
@@ -368994,7 +368994,7 @@
       ]
     },
     "564758": {
-      "scraped_at": "2026-11-29T18:04:13.775900+00:00",
+      "scraped_at": "2026-11-29T18:57:58.805996+00:00",
       "source_url": "https://www.koora-l.live/game/4750780",
       "status": "live",
       "home_team": "Celta Vigo",
@@ -369002,37 +369002,37 @@
       "score": {
         "home": 1,
         "away": 1,
-        "ht_home": -1,
-        "ht_away": -1
+        "ht_home": 1,
+        "ht_away": 1
       },
       "stats": {
         "yellow_cards": {
           "home": 0,
-          "away": 1
+          "away": 2
         },
         "corners": {
-          "home": 0,
+          "home": 3,
           "away": 1
         },
         "fouls": {
-          "home": 3,
-          "away": 4
+          "home": 7,
+          "away": 10
         },
         "offsides": {
           "home": 2,
           "away": 0
         },
         "possession": {
-          "home": "58%",
-          "away": "42%"
+          "home": "56%",
+          "away": "44%"
         },
         "shots": {
-          "home": 2,
-          "away": 2
+          "home": 5,
+          "away": 4
         },
         "shots_on_target": {
-          "home": 1,
-          "away": 1
+          "home": 2,
+          "away": 2
         },
         "goals": {
           "home": 1,
@@ -369040,23 +369040,35 @@
         },
         "shots_off_goal": {
           "home": 1,
-          "away": 1
-        },
-        "shots_insidebox": {
-          "home": 2,
           "away": 2
         },
+        "blocked_shots": {
+          "home": 2,
+          "away": 0
+        },
+        "shots_insidebox": {
+          "home": 5,
+          "away": 3
+        },
+        "shots_outsidebox": {
+          "home": 0,
+          "away": 1
+        },
+        "goalkeeper_saves": {
+          "home": 0,
+          "away": 1
+        },
         "total_passes": {
-          "home": 206,
-          "away": 153
+          "home": 429,
+          "away": 352
         },
         "passes_accurate": {
-          "home": 184,
-          "away": 130
+          "home": 384,
+          "away": 308
         },
         "expected_goals": {
-          "home": 0.12,
-          "away": 0.82
+          "home": 0.32,
+          "away": 1.04
         }
       },
       "events": [
@@ -369088,6 +369100,58 @@
           "player_s365_id": 102534,
           "assistant_id": 170438,
           "assistant_s365_id": 97429
+        },
+        {
+          "minute": 34,
+          "type": "yellow_card",
+          "team": "away",
+          "player": "Georges Mikautadze",
+          "player_id": 136646,
+          "player_s365_id": 72692
+        },
+        {
+          "minute": 51,
+          "type": "substitution",
+          "team": "away",
+          "player": "Santiago Mourino",
+          "player_out": "Renato Veiga",
+          "player_id": 212858,
+          "player_s365_id": 124711,
+          "player_out_id": 178769,
+          "player_out_s365_id": 109646
+        },
+        {
+          "minute": 54,
+          "type": "goal",
+          "team": "away",
+          "player": "Georges Mikautadze",
+          "goal_type": "normal",
+          "assistant": "Santi Comesana",
+          "player_id": 136646,
+          "player_s365_id": 72692,
+          "assistant_id": 32114,
+          "assistant_s365_id": 44964
+        },
+        {
+          "minute": 66,
+          "type": "substitution",
+          "team": "home",
+          "player": "Pablo Duran",
+          "player_out": "Ferran Jutgla",
+          "player_id": 188859,
+          "player_s365_id": 120801,
+          "player_out_id": 83406,
+          "player_out_s365_id": 102534
+        },
+        {
+          "minute": 67,
+          "type": "substitution",
+          "team": "home",
+          "player": "Hugo Burcio",
+          "player_out": "Javi Rueda",
+          "player_s365_id": 225787,
+          "player_out_id": 253001,
+          "player_out_s365_id": 160284
         }
       ],
       "lineups": {
@@ -369098,7 +369162,7 @@
               "name": "Ionut Radu",
               "number": "13",
               "position": "g",
-              "rating": "6.1",
+              "rating": "5.7",
               "id": 2788,
               "s365_id": 38339,
               "position_detail": "Goalkeeper",
@@ -369107,39 +369171,41 @@
                 "depth": 0,
                 "side": 50
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
                 "penalties_saved": {
                   "made": 0,
                   "total": 1,
                   "pct": 0
                 },
-                "goals_conceded": 1,
-                "passes_final_third": 1,
+                "goals_conceded": 2,
+                "passes_final_third": 4,
                 "passes": {
-                  "made": 9,
-                  "total": 10,
-                  "pct": 90
+                  "made": 24,
+                  "total": 29,
+                  "pct": 83
                 },
                 "long_passes": {
-                  "made": 2,
-                  "total": 3,
-                  "pct": 67
+                  "made": 4,
+                  "total": 9,
+                  "pct": 44
                 },
-                "touches": 11,
-                "xgot_faced": 0.79,
-                "goals_prevented": -0.21,
-                "possession_lost": 1,
-                "defensive_actions": 1,
+                "touches": 31,
+                "xgot_faced": 0.94,
+                "goals_prevented": -1.06,
+                "possession_lost": 5,
+                "defensive_actions": 2,
                 "stat_57": 1,
-                "recoveries": 3
-              }
+                "clearances": 1,
+                "recoveries": 7
+              },
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0Y02S04U044S0944D02N04002P02200224P02z0U0%26dir%3drtl"
             },
             {
               "name": "Marcos Alonso",
               "number": "3",
               "position": "d",
-              "rating": "6.3",
+              "rating": "6",
               "id": 3195,
               "s365_id": 1612,
               "position_detail": "Centre Back",
@@ -369148,23 +369214,24 @@
                 "depth": 33,
                 "side": 25
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
-                "xa": 0.02,
-                "passes_final_third": 7,
+                "xa": 0.03,
+                "passes_final_third": 10,
+                "back_passes": 5,
                 "passes": {
-                  "made": 29,
-                  "total": 33,
-                  "pct": 88
+                  "made": 55,
+                  "total": 63,
+                  "pct": 87
                 },
                 "long_passes": {
                   "made": 1,
-                  "total": 1,
-                  "pct": 100
+                  "total": 4,
+                  "pct": 25
                 },
-                "touches": 33,
-                "possession_lost": 4,
-                "recoveries": 1,
+                "touches": 64,
+                "possession_lost": 9,
+                "recoveries": 2,
                 "aerial_duels_won": {
                   "made": 0,
                   "total": 1,
@@ -369186,37 +369253,38 @@
                 "depth": 33,
                 "side": 50
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
                 "xa": 0.01,
-                "passes_final_third": 1,
-                "back_passes": 2,
+                "passes_final_third": 2,
+                "back_passes": 8,
                 "passes": {
-                  "made": 20,
-                  "total": 22,
-                  "pct": 91
+                  "made": 50,
+                  "total": 52,
+                  "pct": 96
                 },
                 "long_passes": {
+                  "made": 2,
+                  "total": 3,
+                  "pct": 67
+                },
+                "touches": 55,
+                "possession_lost": 2,
+                "clearances": 3,
+                "recoveries": 5,
+                "aerial_duels_won": {
                   "made": 1,
                   "total": 2,
                   "pct": 50
-                },
-                "touches": 23,
-                "possession_lost": 2,
-                "clearances": 1,
-                "recoveries": 1,
-                "aerial_duels_won": {
-                  "made": 1,
-                  "total": 1,
-                  "pct": 100
                 }
-              }
+              },
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0K036R0603T03063Q033N0D30303O0D609006M0336D3%255c03D0693I03O06F03J03J03G0%26dir%3drtl"
             },
             {
               "name": "Alvaro Nunez",
               "number": "15",
               "position": "d",
-              "rating": "6.2",
+              "rating": "6.1",
               "id": 211835,
               "s365_id": 117744,
               "position_detail": "Right Back",
@@ -369225,35 +369293,41 @@
                 "depth": 33,
                 "side": 75
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
                 "xa": 0.02,
-                "passes_final_third": 3,
-                "back_passes": 5,
+                "passes_final_third": 5,
+                "back_passes": 12,
                 "passes": {
-                  "made": 23,
-                  "total": 27,
-                  "pct": 85
+                  "made": 50,
+                  "total": 54,
+                  "pct": 93
                 },
                 "long_passes": {
                   "made": 0,
                   "total": 2,
                   "pct": 0
                 },
-                "touches": 32,
-                "fouls_committed": 2,
-                "possession_lost": 5,
+                "dribbles": {
+                  "made": 0,
+                  "total": 1,
+                  "pct": 0
+                },
+                "touches": 63,
+                "fouls_won": 2,
+                "fouls_committed": 3,
+                "possession_lost": 7,
                 "clearances": 2,
-                "recoveries": 1,
+                "recoveries": 7,
                 "tackles_won": {
                   "made": 1,
                   "total": 1,
                   "pct": 100
                 },
                 "ground_duels_won": {
-                  "made": 1,
-                  "total": 4,
-                  "pct": 25
+                  "made": 3,
+                  "total": 8,
+                  "pct": 38
                 }
               },
               "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0Z09z0M09T09x09009U0909S0909E0%26dir%3drtl"
@@ -369271,48 +369345,60 @@
                 "depth": 66,
                 "side": 0
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
-                "xa": 0.03,
-                "passes_final_third": 2,
-                "back_passes": 9,
+                "xg": 0.05,
+                "shots": 1,
+                "xa": 0.04,
+                "passes_final_third": 4,
+                "back_passes": 18,
                 "passes": {
-                  "made": 21,
-                  "total": 24,
-                  "pct": 88
+                  "made": 35,
+                  "total": 42,
+                  "pct": 83
+                },
+                "long_passes": {
+                  "made": 4,
+                  "total": 5,
+                  "pct": 80
                 },
                 "crosses": {
                   "made": 0,
-                  "total": 2,
+                  "total": 5,
                   "pct": 0
                 },
                 "dribbles": {
-                  "made": 0,
-                  "total": 1,
-                  "pct": 0
+                  "made": 1,
+                  "total": 3,
+                  "pct": 33
                 },
-                "touches": 31,
+                "touches": 66,
                 "fouls_won": 1,
-                "possession_lost": 7,
+                "possession_lost": 18,
+                "dribbled_past": 1,
+                "shots_blocked": 1,
+                "clearances": 1,
+                "interceptions": 1,
                 "recoveries": 3,
                 "tackles_won": {
-                  "made": 1,
-                  "total": 1,
+                  "made": 2,
+                  "total": 2,
                   "pct": 100
                 },
                 "ground_duels_won": {
-                  "made": 2,
-                  "total": 3,
-                  "pct": 67
+                  "made": 4,
+                  "total": 7,
+                  "pct": 57
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dF099G0D909I09r09_09z0Z09z0a0%26dir%3drtl"
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dF099G0D909I09r09_09z0Z09z0a0%26dir%3drtl",
+              "has_shot_chart": true
             },
             {
               "name": "Andres Antanon",
               "number": "28",
               "position": "m",
-              "rating": "6.4",
+              "rating": "6.3",
               "id": null,
               "s365_id": 228257,
               "position_detail": "Central Midfield",
@@ -369321,19 +369407,36 @@
                 "depth": 66,
                 "side": 33
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
-                "xa": 0.02,
-                "passes_final_third": 4,
-                "back_passes": 2,
+                "xa": 0.03,
+                "passes_final_third": 6,
+                "back_passes": 5,
                 "passes": {
-                  "made": 18,
-                  "total": 20,
-                  "pct": 90
+                  "made": 34,
+                  "total": 40,
+                  "pct": 85
                 },
-                "touches": 20,
-                "possession_lost": 2,
-                "recoveries": 2
+                "dribbles": {
+                  "made": 0,
+                  "total": 1,
+                  "pct": 0
+                },
+                "touches": 43,
+                "fouls_committed": 1,
+                "possession_lost": 7,
+                "interceptions": 1,
+                "recoveries": 3,
+                "aerial_duels_won": {
+                  "made": 0,
+                  "total": 1,
+                  "pct": 0
+                },
+                "ground_duels_won": {
+                  "made": 0,
+                  "total": 2,
+                  "pct": 0
+                }
               },
               "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dv04z0094g04U04z0r0%26dir%3drtl"
             },
@@ -369350,29 +369453,30 @@
                 "depth": 66,
                 "side": 66
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
                 "xa": 0.05,
-                "passes_final_third": 3,
-                "back_passes": 4,
+                "passes_final_third": 6,
+                "back_passes": 10,
                 "passes": {
-                  "made": 25,
-                  "total": 25,
-                  "pct": 100
+                  "made": 49,
+                  "total": 50,
+                  "pct": 98
                 },
                 "dribbles": {
                   "made": 1,
                   "total": 1,
                   "pct": 100
                 },
-                "touches": 29,
+                "touches": 56,
                 "final_third_possession": 2,
-                "possession_lost": 2,
+                "possession_lost": 3,
+                "interceptions": 1,
                 "recoveries": 4,
                 "ground_duels_won": {
-                  "made": 1,
-                  "total": 2,
-                  "pct": 50
+                  "made": 2,
+                  "total": 3,
+                  "pct": 67
                 }
               },
               "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dc09_09F09N09%255d09R09e09R09z0d0%26dir%3drtl"
@@ -369381,7 +369485,7 @@
               "name": "Javi Rueda",
               "number": "17",
               "position": "d",
-              "rating": "5.5",
+              "rating": "5.4",
               "id": 253001,
               "s365_id": 160284,
               "position_detail": "Right Back",
@@ -369390,16 +369494,20 @@
                 "depth": 66,
                 "side": 100
               },
-              "minutes": 31,
+              "minutes": 66,
               "stats": {
+                "xg": 0.06,
+                "shots": 1,
+                "shots_on_target": 1,
+                "xgot": 0.03,
                 "offsides": 1,
-                "xa": 0.03,
-                "passes_final_third": 1,
-                "back_passes": 8,
+                "xa": 0.04,
+                "passes_final_third": 3,
+                "back_passes": 17,
                 "passes": {
-                  "made": 13,
-                  "total": 15,
-                  "pct": 87
+                  "made": 30,
+                  "total": 34,
+                  "pct": 88
                 },
                 "long_passes": {
                   "made": 1,
@@ -369408,38 +369516,41 @@
                 },
                 "crosses": {
                   "made": 1,
-                  "total": 3,
-                  "pct": 33
+                  "total": 4,
+                  "pct": 25
                 },
                 "dribbles": {
-                  "made": 1,
-                  "total": 1,
+                  "made": 2,
+                  "total": 2,
                   "pct": 100
                 },
-                "touches": 22,
+                "touches": 49,
                 "penalties_conceded": 1,
-                "fouls_committed": 1,
+                "fouls_committed": 2,
                 "final_third_possession": 1,
-                "possession_lost": 4,
-                "recoveries": 2,
+                "possession_lost": 8,
+                "dribbled_past": 1,
+                "recoveries": 3,
                 "aerial_duels_won": {
-                  "made": 1,
-                  "total": 2,
+                  "made": 2,
+                  "total": 4,
                   "pct": 50
                 },
                 "ground_duels_won": {
-                  "made": 1,
-                  "total": 1,
-                  "pct": 100
+                  "made": 2,
+                  "total": 4,
+                  "pct": 50
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0I09r09T09Z09%255e09%255c09909%26dir%3drtl"
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0I09r09T09Z09%255e09%255c09909%26dir%3drtl",
+              "has_shot_chart": true,
+              "sub_off": 67
             },
             {
               "name": "Williot Swedberg",
               "number": "19",
               "position": "f",
-              "rating": "7.2",
+              "rating": "7.1",
               "id": 170438,
               "s365_id": 97429,
               "position_detail": "Left Forward",
@@ -369448,20 +369559,25 @@
                 "depth": 99,
                 "side": 0
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
                 "assists": 1,
                 "xg": 0.06,
                 "shots": 1,
                 "shots_off_target": 1,
-                "xa": 0.08,
+                "xa": 0.07,
                 "chances_created": 1,
-                "passes_final_third": 1,
-                "back_passes": 2,
+                "passes_final_third": 2,
+                "back_passes": 4,
                 "passes": {
-                  "made": 6,
-                  "total": 7,
-                  "pct": 86
+                  "made": 14,
+                  "total": 15,
+                  "pct": 93
+                },
+                "long_passes": {
+                  "made": 1,
+                  "total": 1,
+                  "pct": 100
                 },
                 "crosses": {
                   "made": 1,
@@ -369469,18 +369585,19 @@
                   "pct": 100
                 },
                 "dribbles": {
-                  "made": 0,
-                  "total": 1,
-                  "pct": 0
+                  "made": 1,
+                  "total": 4,
+                  "pct": 25
                 },
-                "touches": 14,
+                "touches": 27,
                 "fouls_won": 2,
-                "possession_lost": 3,
+                "fouls_committed": 1,
+                "possession_lost": 6,
                 "recoveries": 2,
                 "ground_duels_won": {
-                  "made": 2,
-                  "total": 3,
-                  "pct": 67
+                  "made": 3,
+                  "total": 7,
+                  "pct": 43
                 }
               },
               "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3da049m04O04T04i04z0z0L0%26dir%3drtl",
@@ -369490,7 +369607,7 @@
               "name": "Ferran Jutgla",
               "number": "9",
               "position": "f",
-              "rating": "7.5",
+              "rating": "6.8",
               "id": 83406,
               "s365_id": 102534,
               "position_detail": "Right Forward",
@@ -369499,22 +369616,22 @@
                 "depth": 99,
                 "side": 50
               },
-              "minutes": 31,
+              "minutes": 65,
               "stats": {
                 "goals": 1,
-                "xg": 0.06,
-                "shots": 1,
+                "xg": 0.15,
+                "shots": 2,
                 "shots_on_target": 1,
                 "xgot": 0.19,
                 "offsides": 1,
-                "xa": 0.06,
-                "chances_created": 1,
-                "passes_final_third": 2,
-                "back_passes": 1,
+                "xa": 0.08,
+                "chances_created": 2,
+                "passes_final_third": 3,
+                "back_passes": 6,
                 "passes": {
-                  "made": 7,
-                  "total": 9,
-                  "pct": 78
+                  "made": 17,
+                  "total": 19,
+                  "pct": 89
                 },
                 "long_passes": {
                   "made": 2,
@@ -369523,29 +369640,36 @@
                 },
                 "dribbles": {
                   "made": 0,
-                  "total": 1,
+                  "total": 3,
                   "pct": 0
                 },
-                "touches": 13,
-                "possession_lost": 4,
+                "touches": 34,
+                "fouls_won": 3,
+                "errors_leading_to_goal": 1,
+                "possession_lost": 9,
+                "dribbled_past": 1,
+                "shots_blocked": 1,
+                "recoveries": 1,
                 "aerial_duels_won": {
                   "made": 1,
                   "total": 2,
                   "pct": 50
                 },
                 "ground_duels_won": {
-                  "made": 0,
-                  "total": 1,
-                  "pct": 0
+                  "made": 3,
+                  "total": 7,
+                  "pct": 43
                 }
               },
-              "has_shot_chart": true
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0%256003G03003K03F03T033N03030D3I03G033N0E30063T03T03e03F0300%26dir%3drtl",
+              "has_shot_chart": true,
+              "sub_off": 66
             },
             {
               "name": "Hugo Alvarez",
               "number": "23",
               "position": "f",
-              "rating": "6.5",
+              "rating": "6.7",
               "id": 175869,
               "s365_id": 104752,
               "position_detail": "Left Forward",
@@ -369554,23 +369678,65 @@
                 "depth": 99,
                 "side": 100
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
-                "xa": 0.04,
-                "passes_final_third": 2,
-                "back_passes": 3,
+                "xa": 0.07,
+                "chances_created": 1,
+                "passes_final_third": 4,
+                "back_passes": 6,
                 "passes": {
-                  "made": 13,
-                  "total": 14,
-                  "pct": 93
+                  "made": 33,
+                  "total": 38,
+                  "pct": 87
                 },
-                "touches": 15,
-                "possession_lost": 2,
-                "recoveries": 2
-              }
+                "long_passes": {
+                  "made": 1,
+                  "total": 1,
+                  "pct": 100
+                },
+                "crosses": {
+                  "made": 0,
+                  "total": 3,
+                  "pct": 0
+                },
+                "touches": 44,
+                "fouls_won": 1,
+                "possession_lost": 10,
+                "recoveries": 3,
+                "ground_duels_won": {
+                  "made": 1,
+                  "total": 1,
+                  "pct": 100
+                }
+              },
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dT03O03003R0303P03O03D06D03d09T03U033T093N030063306K030300303E03N03066M03J03%26dir%3drtl"
             }
           ],
           "subs": [
+            {
+              "name": "Hugo Burcio",
+              "number": "30",
+              "position": "m",
+              "rating": null,
+              "id": null,
+              "s365_id": 225787,
+              "position_detail": "Central Midfield",
+              "minutes": 1,
+              "stats": {},
+              "sub_on": 67
+            },
+            {
+              "name": "Pablo Duran",
+              "number": "11",
+              "position": "f",
+              "rating": null,
+              "id": 188859,
+              "s365_id": 120801,
+              "position_detail": "Centre Forward",
+              "minutes": 3,
+              "stats": {},
+              "sub_on": 66
+            },
             {
               "name": "Altay Bayindir",
               "number": "1",
@@ -369606,15 +369772,6 @@
               "id": 133570,
               "s365_id": 81560,
               "position_detail": "Right Back"
-            },
-            {
-              "name": "Hugo Burcio",
-              "number": "30",
-              "position": "m",
-              "rating": null,
-              "id": null,
-              "s365_id": 225787,
-              "position_detail": "Central Midfield"
             },
             {
               "name": "Aleix Febas",
@@ -369659,15 +369816,6 @@
               "rating": null,
               "id": 3201,
               "s365_id": 1504,
-              "position_detail": "Centre Forward"
-            },
-            {
-              "name": "Pablo Duran",
-              "number": "11",
-              "position": "f",
-              "rating": null,
-              "id": 188859,
-              "s365_id": 120801,
               "position_detail": "Centre Forward"
             },
             {
@@ -369749,7 +369897,7 @@
               "name": "Peter Gulacsi",
               "number": "25",
               "position": "g",
-              "rating": "6.1",
+              "rating": "6.2",
               "id": 9533,
               "s365_id": 7897,
               "position_detail": "Goalkeeper",
@@ -369758,32 +369906,35 @@
                 "depth": 0,
                 "side": 50
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
+                "saves": 1,
                 "goals_conceded": 1,
-                "passes_final_third": 1,
+                "passes_final_third": 2,
                 "passes": {
-                  "made": 11,
-                  "total": 14,
-                  "pct": 79
+                  "made": 20,
+                  "total": 24,
+                  "pct": 83
                 },
                 "long_passes": {
                   "made": 1,
-                  "total": 4,
-                  "pct": 25
+                  "total": 5,
+                  "pct": 20
                 },
-                "touches": 14,
-                "xgot_faced": 0.19,
-                "goals_prevented": -0.81,
-                "possession_lost": 3,
-                "recoveries": 1
-              }
+                "touches": 26,
+                "xgot_faced": 0.22,
+                "goals_prevented": -0.78,
+                "possession_lost": 4,
+                "defensive_actions": 1,
+                "recoveries": 5
+              },
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dX02y02U024R02744Q04924e02z0k0%26dir%3dltr"
             },
             {
               "name": "Carlos Romero",
               "number": "20",
               "position": "d",
-              "rating": "6.3",
+              "rating": "6.6",
               "id": 186564,
               "s365_id": 116646,
               "position_detail": "Left Back",
@@ -369792,28 +369943,40 @@
                 "depth": 33,
                 "side": 0
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
-                "back_passes": 2,
+                "passes_final_third": 1,
+                "back_passes": 9,
                 "passes": {
-                  "made": 7,
-                  "total": 7,
+                  "made": 27,
+                  "total": 30,
+                  "pct": 90
+                },
+                "long_passes": {
+                  "made": 0,
+                  "total": 1,
+                  "pct": 0
+                },
+                "dribbles": {
+                  "made": 1,
+                  "total": 1,
                   "pct": 100
                 },
-                "touches": 14,
-                "possession_lost": 3,
+                "touches": 48,
+                "fouls_won": 1,
+                "possession_lost": 8,
                 "dribbled_past": 1,
-                "clearances": 2,
+                "clearances": 6,
                 "recoveries": 2,
                 "aerial_duels_won": {
                   "made": 0,
-                  "total": 1,
+                  "total": 2,
                   "pct": 0
                 },
                 "ground_duels_won": {
-                  "made": 0,
-                  "total": 1,
-                  "pct": 0
+                  "made": 2,
+                  "total": 4,
+                  "pct": 50
                 }
               },
               "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dM09%255e04W04j04z0z0z00%26dir%3dltr"
@@ -369831,36 +369994,43 @@
                 "depth": 33,
                 "side": 33
               },
-              "minutes": 31,
+              "minutes": 50,
               "stats": {
                 "passes_final_third": 3,
-                "back_passes": 1,
+                "back_passes": 3,
                 "passes": {
-                  "made": 24,
-                  "total": 28,
-                  "pct": 86
+                  "made": 37,
+                  "total": 41,
+                  "pct": 90
                 },
                 "long_passes": {
-                  "made": 2,
-                  "total": 5,
-                  "pct": 40
+                  "made": 3,
+                  "total": 6,
+                  "pct": 50
                 },
-                "touches": 29,
+                "touches": 43,
+                "fouls_committed": 1,
                 "possession_lost": 4,
-                "recoveries": 2,
+                "recoveries": 4,
                 "aerial_duels_won": {
                   "made": 1,
                   "total": 1,
                   "pct": 100
+                },
+                "ground_duels_won": {
+                  "made": 1,
+                  "total": 2,
+                  "pct": 50
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3d%255b0909T09Q09009z0z0z0i0%26dir%3dltr"
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3d%255b0909T09Q09009z0z0z0i0%26dir%3dltr",
+              "sub_off": 51
             },
             {
               "name": "Logan Costa",
               "number": "2",
               "position": "d",
-              "rating": "6.6",
+              "rating": "7.3",
               "id": 814,
               "s365_id": 104330,
               "position_detail": "Centre Back",
@@ -369869,30 +370039,35 @@
                 "depth": 33,
                 "side": 66
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
-                "passes_final_third": 2,
+                "xa": 0.02,
+                "chances_created": 1,
+                "passes_final_third": 5,
+                "back_passes": 2,
                 "passes": {
-                  "made": 26,
-                  "total": 27,
-                  "pct": 96
+                  "made": 56,
+                  "total": 59,
+                  "pct": 95
                 },
                 "long_passes": {
                   "made": 0,
-                  "total": 1,
+                  "total": 2,
                   "pct": 0
                 },
-                "touches": 33,
-                "possession_lost": 1,
-                "clearances": 4,
+                "touches": 73,
+                "possession_lost": 3,
+                "clearances": 9,
+                "interceptions": 1,
+                "recoveries": 4,
                 "tackles_won": {
-                  "made": 2,
-                  "total": 2,
+                  "made": 3,
+                  "total": 3,
                   "pct": 100
                 },
                 "ground_duels_won": {
-                  "made": 2,
-                  "total": 2,
+                  "made": 3,
+                  "total": 3,
                   "pct": 100
                 }
               },
@@ -369902,7 +370077,7 @@
               "name": "Alex Freeman",
               "number": "3",
               "position": "d",
-              "rating": "6.5",
+              "rating": "6.6",
               "id": 177823,
               "s365_id": 153703,
               "position_detail": "Right Back",
@@ -369911,36 +370086,48 @@
                 "depth": 33,
                 "side": 100
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
-                "passes_final_third": 1,
-                "back_passes": 1,
+                "xa": 0.01,
+                "passes_final_third": 3,
+                "back_passes": 8,
                 "passes": {
-                  "made": 15,
-                  "total": 17,
-                  "pct": 88
+                  "made": 31,
+                  "total": 35,
+                  "pct": 89
                 },
                 "long_passes": {
                   "made": 1,
                   "total": 1,
                   "pct": 100
                 },
-                "touches": 25,
-                "fouls_committed": 1,
-                "final_third_possession": 1,
-                "possession_lost": 4,
-                "interceptions": 2,
-                "recoveries": 2,
-                "tackles_won": {
+                "crosses": {
+                  "made": 0,
+                  "total": 1,
+                  "pct": 0
+                },
+                "dribbles": {
                   "made": 1,
                   "total": 1,
                   "pct": 100
                 },
-                "ground_duels_won": {
+                "touches": 52,
+                "fouls_committed": 1,
+                "final_third_possession": 1,
+                "possession_lost": 8,
+                "interceptions": 2,
+                "recoveries": 4,
+                "tackles_won": {
                   "made": 1,
-                  "total": 3,
-                  "pct": 33
-                }
+                  "total": 2,
+                  "pct": 50
+                },
+                "ground_duels_won": {
+                  "made": 3,
+                  "total": 5,
+                  "pct": 60
+                },
+                "blocks": 1
               },
               "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0z0e09P09E09g099L0%26dir%3dltr"
             },
@@ -369957,41 +370144,45 @@
                 "depth": 66,
                 "side": 20
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
                 "xg": 0.03,
                 "shots": 1,
                 "shots_off_target": 1,
-                "passes_final_third": 2,
-                "back_passes": 2,
+                "xa": 0.01,
+                "passes_final_third": 6,
+                "back_passes": 4,
                 "passes": {
-                  "made": 10,
-                  "total": 14,
-                  "pct": 71
+                  "made": 31,
+                  "total": 39,
+                  "pct": 79
                 },
                 "long_passes": {
                   "made": 0,
-                  "total": 2,
+                  "total": 4,
                   "pct": 0
                 },
-                "touches": 16,
-                "fouls_won": 1,
-                "possession_lost": 4,
-                "recoveries": 2,
-                "tackles_won": {
+                "dribbles": {
                   "made": 1,
                   "total": 1,
                   "pct": 100
                 },
+                "touches": 47,
+                "fouls_won": 3,
+                "fouls_committed": 3,
+                "possession_lost": 8,
+                "dribbled_past": 1,
+                "interceptions": 1,
+                "recoveries": 3,
                 "aerial_duels_won": {
                   "made": 0,
                   "total": 1,
                   "pct": 0
                 },
                 "ground_duels_won": {
-                  "made": 1,
-                  "total": 1,
-                  "pct": 100
+                  "made": 5,
+                  "total": 9,
+                  "pct": 56
                 }
               },
               "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0%255d09j09z0009z0P09I09K0%26dir%3dltr",
@@ -370001,7 +370192,7 @@
               "name": "Carlos Macia",
               "number": "16",
               "position": "m",
-              "rating": "6.3",
+              "rating": "6.5",
               "id": 289770,
               "s365_id": 228291,
               "position_detail": "Central Midfield",
@@ -370010,25 +370201,26 @@
                 "depth": 66,
                 "side": 50
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
-                "passes_final_third": 2,
-                "back_passes": 2,
+                "passes_final_third": 3,
+                "back_passes": 3,
                 "passes": {
-                  "made": 10,
-                  "total": 12,
-                  "pct": 83
+                  "made": 21,
+                  "total": 26,
+                  "pct": 81
                 },
                 "long_passes": {
                   "made": 1,
                   "total": 2,
                   "pct": 50
                 },
-                "touches": 15,
+                "touches": 32,
                 "fouls_committed": 1,
-                "possession_lost": 2,
-                "dribbled_past": 1,
-                "interceptions": 1,
+                "possession_lost": 6,
+                "dribbled_past": 2,
+                "interceptions": 2,
+                "recoveries": 1,
                 "tackles_won": {
                   "made": 2,
                   "total": 2,
@@ -370036,16 +370228,18 @@
                 },
                 "ground_duels_won": {
                   "made": 2,
-                  "total": 3,
-                  "pct": 67
-                }
-              }
+                  "total": 5,
+                  "pct": 40
+                },
+                "blocks": 1
+              },
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dD033D03U03S0360336N033W06O03R03G03N03D03g03F033_03v0%26dir%3dltr"
             },
             {
               "name": "Santi Comesana",
               "number": "14",
               "position": "m",
-              "rating": "6",
+              "rating": "7.1",
               "id": 32114,
               "s365_id": 44964,
               "position_detail": "Central Midfield",
@@ -370054,29 +370248,37 @@
                 "depth": 66,
                 "side": 80
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
-                "back_passes": 6,
+                "assists": 1,
+                "xa": 0.2,
+                "chances_created": 1,
+                "dangerous_chances": 1,
+                "passes_final_third": 5,
+                "back_passes": 10,
                 "passes": {
-                  "made": 14,
-                  "total": 16,
+                  "made": 37,
+                  "total": 42,
                   "pct": 88
                 },
                 "long_passes": {
                   "made": 1,
-                  "total": 1,
-                  "pct": 100
+                  "total": 2,
+                  "pct": 50
                 },
-                "touches": 16,
+                "touches": 47,
                 "fouls_committed": 2,
                 "final_third_possession": 1,
-                "possession_lost": 2,
-                "recoveries": 2,
+                "possession_lost": 5,
+                "clearances": 1,
+                "interceptions": 2,
+                "recoveries": 6,
                 "ground_duels_won": {
-                  "made": 0,
-                  "total": 2,
-                  "pct": 0
-                }
+                  "made": 2,
+                  "total": 4,
+                  "pct": 50
+                },
+                "blocks": 1
               },
               "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3d%255c09z09z0o09H09T09z0F0%26dir%3dltr"
             },
@@ -370084,7 +370286,7 @@
               "name": "Tani Oluwaseyi",
               "number": "21",
               "position": "f",
-              "rating": "6.7",
+              "rating": "6.8",
               "id": 177826,
               "s365_id": 127380,
               "position_detail": "Centre Forward",
@@ -370093,17 +370295,24 @@
                 "depth": 99,
                 "side": 0
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
+                "passes_final_third": 1,
+                "back_passes": 3,
                 "passes": {
-                  "made": 1,
-                  "total": 3,
-                  "pct": 33
+                  "made": 6,
+                  "total": 10,
+                  "pct": 60
                 },
-                "touches": 7,
+                "long_passes": {
+                  "made": 0,
+                  "total": 1,
+                  "pct": 0
+                },
+                "touches": 17,
                 "fouls_won": 1,
-                "possession_lost": 3,
-                "clearances": 2,
+                "possession_lost": 5,
+                "clearances": 3,
                 "recoveries": 2,
                 "aerial_duels_won": {
                   "made": 2,
@@ -370115,13 +370324,14 @@
                   "total": 1,
                   "pct": 100
                 }
-              }
+              },
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dG06J03O033i0303%255b03F03P0306z0z0L03%255c0%26dir%3dltr"
             },
             {
               "name": "Georges Mikautadze",
               "number": "9",
               "position": "f",
-              "rating": "7.3",
+              "rating": "8",
               "id": 136646,
               "s365_id": 72692,
               "position_detail": "Centre Forward",
@@ -370130,41 +370340,49 @@
                 "depth": 99,
                 "side": 50
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
-                "goals": 1,
+                "goals": 2,
                 "penalty_goals": 1,
-                "xg": 0.79,
-                "shots": 1,
-                "shots_on_target": 1,
-                "xgot": 0.79,
-                "xa": 0.02,
+                "xg": 0.96,
+                "shots": 2,
+                "shots_on_target": 2,
+                "xgot": 0.94,
+                "xa": 0.04,
                 "chances_created": 1,
-                "back_passes": 4,
+                "back_passes": 6,
                 "passes": {
-                  "made": 6,
-                  "total": 8,
-                  "pct": 75
+                  "made": 11,
+                  "total": 15,
+                  "pct": 73
+                },
+                "long_passes": {
+                  "made": 1,
+                  "total": 1,
+                  "pct": 100
                 },
                 "crosses": {
                   "made": 1,
                   "total": 1,
                   "pct": 100
                 },
-                "touches": 13,
-                "possession_lost": 5,
+                "touches": 24,
+                "fouls_won": 1,
+                "fouls_committed": 1,
+                "possession_lost": 8,
+                "dribbled_past": 1,
                 "recoveries": 1,
                 "aerial_duels_won": {
-                  "made": 0,
-                  "total": 1,
-                  "pct": 0
+                  "made": 1,
+                  "total": 2,
+                  "pct": 50
                 },
                 "ground_duels_won": {
-                  "made": 0,
-                  "total": 1,
-                  "pct": 0
+                  "made": 1,
+                  "total": 4,
+                  "pct": 25
                 },
-                "big_chances_scored": 1
+                "big_chances_scored": 2
               },
               "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0e09G09z0O09X09Z09%26dir%3dltr",
               "has_shot_chart": true
@@ -370173,7 +370391,7 @@
               "name": "Tajon Buchanan",
               "number": "17",
               "position": "f",
-              "rating": "6.4",
+              "rating": "6.8",
               "id": 113175,
               "s365_id": 65629,
               "position_detail": "Right Forward",
@@ -370182,22 +370400,73 @@
                 "depth": 99,
                 "side": 100
               },
-              "minutes": 31,
+              "minutes": 68,
               "stats": {
+                "xg": 0.04,
+                "shots": 1,
+                "shots_off_target": 1,
+                "xa": 0.01,
                 "passes_final_third": 1,
-                "back_passes": 3,
+                "back_passes": 7,
                 "passes": {
-                  "made": 6,
-                  "total": 7,
-                  "pct": 86
+                  "made": 14,
+                  "total": 16,
+                  "pct": 88
                 },
-                "touches": 10,
-                "possession_lost": 2,
-                "recoveries": 3
-              }
+                "touches": 23,
+                "fouls_won": 1,
+                "possession_lost": 4,
+                "interceptions": 1,
+                "recoveries": 5,
+                "aerial_duels_won": {
+                  "made": 1,
+                  "total": 1,
+                  "pct": 100
+                },
+                "ground_duels_won": {
+                  "made": 2,
+                  "total": 2,
+                  "pct": 100
+                }
+              },
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0z0O03E03O06003F03M03003F03E06J06O06006033H0%26dir%3dltr",
+              "has_shot_chart": true
             }
           ],
           "subs": [
+            {
+              "name": "Santiago Mourino",
+              "number": "15",
+              "position": "d",
+              "rating": "6.7",
+              "id": 212858,
+              "s365_id": 124711,
+              "position_detail": "Right Back",
+              "minutes": 18,
+              "stats": {
+                "passes": {
+                  "made": 16,
+                  "total": 16,
+                  "pct": 100
+                },
+                "touches": 18,
+                "fouls_committed": 1,
+                "clearances": 1,
+                "interceptions": 1,
+                "aerial_duels_won": {
+                  "made": 1,
+                  "total": 1,
+                  "pct": 100
+                },
+                "ground_duels_won": {
+                  "made": 0,
+                  "total": 1,
+                  "pct": 0
+                }
+              },
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0r02P02F022P02442S022S02202R02V02O02c0%26dir%3dltr",
+              "sub_on": 51
+            },
             {
               "name": "Ruben Gomez",
               "number": "13",
@@ -370223,15 +370492,6 @@
               "rating": null,
               "id": null,
               "s365_id": 272355,
-              "position_detail": "Right Back"
-            },
-            {
-              "name": "Santiago Mourino",
-              "number": "15",
-              "position": "d",
-              "rating": null,
-              "id": 212858,
-              "s365_id": 124711,
               "position_detail": "Right Back"
             },
             {
@@ -370350,7 +370610,7 @@
           "name": "Yellow Cards",
           "name_ar": "بطاقات صفراء",
           "home": 0.0,
-          "away": 1.0
+          "away": 2.0
         },
         "red_cards": {
           "id": 2,
@@ -370363,35 +370623,35 @@
           "id": 3,
           "name": "Total Shots",
           "name_ar": "إجمالي التسديدات",
-          "home": 2.0,
-          "away": 2.0
+          "home": 5.0,
+          "away": 4.0
         },
         "shots_on_goal": {
           "id": 4,
           "name": "Shots on Target",
           "name_ar": "تسديدات على المرمى",
-          "home": 1.0,
-          "away": 1.0
+          "home": 2.0,
+          "away": 2.0
         },
         "shots_off_goal": {
           "id": 5,
           "name": "Shots off Target",
           "name_ar": "تسديدات خارج المرمى",
           "home": 1.0,
-          "away": 1.0
+          "away": 2.0
         },
         "blocked_shots": {
           "id": 6,
           "name": "Blocked Shots",
           "name_ar": "تسديدات تم اعتراضها",
-          "home": 0.0,
+          "home": 2.0,
           "away": 0.0
         },
         "corner_kicks": {
           "id": 8,
           "name": "Corners",
           "name_ar": "الضربات الركنية",
-          "home": 0.0,
+          "home": 3.0,
           "away": 1.0
         },
         "offsides": {
@@ -370405,71 +370665,71 @@
           "id": 10,
           "name": "Possession",
           "name_ar": "الاستحواذ",
-          "home": 58.0,
-          "away": 42.0
+          "home": 56.0,
+          "away": 44.0
         },
         "attacks": {
           "id": 11,
           "name": "Attacks",
           "name_ar": "هجمات",
-          "home": 52.0,
-          "away": 11.0
+          "home": 103.0,
+          "away": 42.0
         },
         "fouls": {
           "id": 12,
           "name": "Fouls",
           "name_ar": "مخالفات",
-          "home": 3.0,
-          "away": 4.0
+          "home": 7.0,
+          "away": 10.0
         },
         "free_kicks": {
           "id": 13,
           "name": "Free Kicks",
           "name_ar": "الركلات الحرة",
-          "home": 3.0,
-          "away": 2.0
+          "home": 9.0,
+          "away": 6.0
         },
         "goal_kicks": {
           "id": 14,
           "name": "Goal Kicks",
           "name_ar": "ضربات مرمى",
-          "home": 0.0,
+          "home": 1.0,
           "away": 2.0
         },
         "throw_ins": {
           "id": 15,
           "name": "Throw-ins",
           "name_ar": "رميات التماس‬‎",
-          "home": 4.0,
-          "away": 5.0
+          "home": 12.0,
+          "away": 10.0
         },
         "accurate_passes": {
           "id": 19,
           "name": "Accurate Passes",
           "name_ar": "تمريرات صحيحة",
-          "home": 184.0,
-          "away": 130.0
+          "home": 384.0,
+          "away": 308.0
         },
         "total_passes": {
           "id": 21,
           "name": "Total Passes",
           "name_ar": "تمريرات",
-          "home": 206.0,
-          "away": 153.0
+          "home": 429.0,
+          "away": 352.0
         },
         "saves": {
           "id": 23,
           "name": "Goalkeeper Saves",
           "name_ar": "تصديات حارس المرمى",
           "home": 0.0,
-          "away": 0.0
+          "away": 1.0
         },
         "dangerous_chances": {
           "id": 24,
           "name": "Dangerous Chances",
           "name_ar": "فرص خطيرة",
           "home": 0.0,
-          "away": 1.0
+          "away": 2.0
         },
         "hit_woodwork": {
           "id": 25,
@@ -370482,43 +370742,43 @@
           "id": 29,
           "name": "Substitutions",
           "name_ar": "تبديلات",
-          "home": 0.0,
-          "away": 0.0
+          "home": 2.0,
+          "away": 1.0
         },
         "fouls_won": {
           "id": 37,
           "name": "Fouls Won",
           "name_ar": "أخطاء حصل عليها",
-          "home": 3.0,
-          "away": 2.0
+          "home": 9.0,
+          "away": 6.0
         },
         "clearances": {
           "id": 40,
           "name": "Clearances",
           "name_ar": "تشتيت كرات",
-          "home": 3.0,
-          "away": 8.0
+          "home": 7.0,
+          "away": 20.0
         },
         "interceptions": {
           "id": 41,
           "name": "Interceptions",
           "name_ar": "اعتراضات",
-          "home": 0.0,
-          "away": 3.0
+          "home": 3.0,
+          "away": 10.0
         },
         "chances_created": {
           "id": 46,
           "name": "Chances Created",
           "name_ar": "صناعة فرص",
-          "home": 2.0,
-          "away": 1.0
+          "home": 4.0,
+          "away": 3.0
         },
         "tackles_won": {
           "id": 51,
           "name": "Successful Tackles",
           "name_ar": "تدخلات ناجحة",
-          "home": 2.0,
-          "away": 5.0
+          "home": 3.0,
+          "away": 6.0
         },
         "crosses_completed": {
           "id": 52,
@@ -370531,120 +370791,134 @@
           "id": 53,
           "name": "Completed Long Passes",
           "name_ar": "تمريرات طويلة اكتملت",
-          "home": 7.0,
-          "away": 6.0
+          "home": 16.0,
+          "away": 8.0
         },
         "dribbles_completed": {
           "id": 54,
           "name": "Completed Dribbles",
           "name_ar": "مراوغات اكتملت",
-          "home": 2.0,
-          "away": 0.0
+          "home": 5.0,
+          "away": 3.0
         },
         "ground_duels_won": {
           "id": 55,
           "name": "Ground Duels Won",
           "name_ar": "كسب التحامات أرضية",
-          "home": 7.0,
-          "away": 7.0
+          "home": 18.0,
+          "away": 21.0
         },
         "aerial_duels_won": {
           "id": 56,
           "name": "Aerial Duels Won",
           "name_ar": "كسب التحامات هوائية",
-          "home": 3.0,
-          "away": 3.0
+          "home": 4.0,
+          "away": 5.0
         },
         "dribbled_past": {
           "id": 60,
           "name": "Dribbled Past",
           "name_ar": "تمت مرواغته",
-          "home": 3.0,
+          "home": 8.0,
+          "away": 0.0
+        },
+        "errors_leading_to_goal": {
+          "id": 66,
+          "name": "Errors Leading to Goal",
+          "name_ar": "خطأ تسبب في هدف",
+          "home": 1.0,
           "away": 0.0
         },
         "possession_lost": {
           "id": 73,
           "name": "Possession Lost",
           "name_ar": "فقد الاستحواذ",
-          "home": 36.0,
-          "away": 33.0
+          "home": 83.0,
+          "away": 60.0
         },
         "xg": {
           "id": 76,
           "name": "Expected Goals (xG)",
           "name_ar": "أهداف متوقعة",
-          "home": 0.12,
-          "away": 0.82
+          "home": 0.32,
+          "away": 1.04
         },
         "xg_conceded": {
           "id": 77,
           "name": "Expected Goals Conceded",
           "name_ar": "أهداف متوقعة أُستقبلت",
-          "home": 0.82,
-          "away": 0.12
+          "home": 1.04,
+          "away": 0.32
         },
         "xg_created": {
           "id": 78,
           "name": "Expected Goals Created",
           "name_ar": "صناعة أهداف متوقعة",
-          "home": 0.35,
-          "away": 0.03
+          "home": 0.45,
+          "away": 0.29
         },
         "xg_on_target": {
           "id": 79,
           "name": "Expected Goals on Target (xGOT)",
           "name_ar": "أهداف متوقعة على المرمى",
-          "home": 0.19,
-          "away": 0.79
+          "home": 0.22,
+          "away": 0.94
         },
         "passes_final_third": {
           "id": 80,
           "name": "Passes into Final Third",
           "name_ar": "تمريرات لداخل الثلث الأخير",
-          "home": 55.0,
-          "away": 5.0
+          "home": 103.0,
+          "away": 30.0
         },
         "back_passes": {
           "id": 81,
           "name": "Back Passes",
           "name_ar": "تمريرات خلفية",
-          "home": 36.0,
-          "away": 21.0
+          "home": 91.0,
+          "away": 55.0
         },
         "final_third_possession": {
           "id": 84,
           "name": "Possession in Final Third",
           "name_ar": "سيطرة على الكرة في الثلث الأخير",
           "home": 3.0,
-          "away": 1.0
+          "away": 2.0
         },
         "shots_inside_box": {
           "id": 146,
           "name": "Shots Inside Box",
           "name_ar": "تسديدات من داخل الصندوق",
-          "home": 2.0,
-          "away": 2.0
+          "home": 5.0,
+          "away": 3.0
+        },
+        "shots_outside_box": {
+          "id": 147,
+          "name": "Shots Outside Box",
+          "name_ar": "تسديدات من خارج الصندوق",
+          "home": 0.0,
+          "away": 1.0
         },
         "passes_own_half": {
           "id": 148,
           "name": "Passes in Own Half",
           "name_ar": "تمريرات في نصف ملعب الفريق",
-          "home": 78.0,
-          "away": 114.0
+          "home": 187.0,
+          "away": 231.0
         },
         "passes_opposition_half": {
           "id": 149,
           "name": "Passes in Opposition Half",
           "name_ar": "تمريرات في نصف ملعب الخصم",
-          "home": 134.0,
-          "away": 40.0
+          "home": 255.0,
+          "away": 123.0
         },
         "duels_won": {
           "id": 150,
           "name": "Duels Won",
           "name_ar": "الفوز بالثنائيات",
-          "home": 10.0,
-          "away": 10.0
+          "home": 22.0,
+          "away": 26.0
         }
       },
       "schema": 2,
@@ -370653,16 +370927,16 @@
       },
       "referee": "Jon Gonzalez",
       "player_of_the_match": {
-        "team": "home",
-        "id": 83406,
-        "s365_id": 102534,
-        "name": "Ferran Jutgla",
-        "rating": "7.5"
+        "team": "away",
+        "id": 136646,
+        "s365_id": 72692,
+        "name": "Georges Mikautadze",
+        "rating": "8"
       },
       "play_time": {
-        "effective": "20:20",
-        "total": "29:16",
-        "effective_pct": 69.5
+        "effective": "45:15",
+        "total": "68:59",
+        "effective_pct": 65.6
       },
       "predictions": {
         "result": {
@@ -370681,13 +370955,12 @@
       "top_performers": {
         "attack": {
           "home": {
-            "id": 83406,
-            "s365_id": 102534,
-            "name": "Ferran Jutgla",
+            "id": 170438,
+            "s365_id": 97429,
+            "name": "Williot Swedberg",
             "stats": {
               "xg": 0.06,
-              "shots_on_target": 1,
-              "minutes": 31
+              "minutes": 68
             }
           },
           "away": {
@@ -370695,9 +370968,9 @@
             "s365_id": 72692,
             "name": "Georges Mikautadze",
             "stats": {
-              "xg": 0.79,
-              "shots_on_target": 1,
-              "minutes": 31
+              "xg": 0.96,
+              "shots_on_target": 2,
+              "minutes": 68
             }
           }
         },
@@ -370707,16 +370980,15 @@
             "s365_id": 87308,
             "name": "I. Moriba",
             "stats": {
-              "minutes": 31
+              "minutes": 68
             }
           },
           "away": {
-            "id": null,
-            "s365_id": 79039,
-            "name": "Papa Gueye",
+            "id": 32114,
+            "s365_id": 44964,
+            "name": "Santi Comesana",
             "stats": {
-              "xg": 0.03,
-              "minutes": 31
+              "minutes": 68
             }
           }
         },
@@ -370726,7 +370998,7 @@
             "s365_id": 56638,
             "name": "Sebastian Caceres",
             "stats": {
-              "minutes": 31
+              "minutes": 68
             }
           },
           "away": {
@@ -370734,7 +371006,8 @@
             "s365_id": 104330,
             "name": "Logan Costa",
             "stats": {
-              "minutes": 31
+              "interceptions": 1,
+              "minutes": 68
             }
           }
         }
@@ -370810,13 +371083,103 @@
             "y": 47.3,
             "z": 1.9
           }
+        },
+        {
+          "minute": 41,
+          "team": "home",
+          "player": "Javier Galan",
+          "player_id": 32336,
+          "player_s365_id": 43413,
+          "xg": 0.05,
+          "xgot": 0.0,
+          "outcome": "blocked",
+          "body_part": "left_foot",
+          "situation": "counter_attack",
+          "x": 84.3,
+          "y": 68.5,
+          "end": {
+            "x": 86.4,
+            "y": 65.9
+          }
+        },
+        {
+          "minute": 44,
+          "team": "home",
+          "player": "Ferran Jutgla",
+          "player_id": 83406,
+          "player_s365_id": 102534,
+          "xg": 0.09,
+          "xgot": 0.0,
+          "outcome": "blocked",
+          "body_part": "right_foot",
+          "situation": "corner",
+          "x": 91.2,
+          "y": 49.5,
+          "end": {
+            "x": 92.3,
+            "y": 49.6
+          }
+        },
+        {
+          "minute": 52,
+          "team": "home",
+          "player": "Javi Rueda",
+          "player_id": 253001,
+          "player_s365_id": 160284,
+          "xg": 0.06,
+          "xgot": 0.03,
+          "outcome": "saved",
+          "body_part": "left_foot",
+          "situation": "open_play",
+          "x": 84.2,
+          "y": 38.3,
+          "end": {
+            "y": 50.3,
+            "z": 5.7
+          }
+        },
+        {
+          "minute": 54,
+          "team": "away",
+          "player": "Georges Mikautadze",
+          "player_id": 136646,
+          "player_s365_id": 72692,
+          "xg": 0.17,
+          "xgot": 0.15,
+          "outcome": "goal",
+          "body_part": "right_foot",
+          "situation": "assisted",
+          "x": 87.9,
+          "y": 43.7,
+          "end": {
+            "y": 49.4,
+            "z": 8.2
+          }
+        },
+        {
+          "minute": 60,
+          "team": "away",
+          "player": "Tajon Buchanan",
+          "player_id": 113175,
+          "player_s365_id": 65629,
+          "xg": 0.04,
+          "xgot": 0.0,
+          "outcome": "off_target",
+          "body_part": "right_foot",
+          "situation": "open_play",
+          "x": 80.0,
+          "y": 37.8,
+          "end": {
+            "y": 44.4,
+            "z": 63.9
+          }
         }
       ]
     },
     "564761": {
-      "scraped_at": "2026-11-29T18:04:17.809582+00:00",
+      "scraped_at": "2026-11-29T18:58:02.882528+00:00",
       "source_url": "https://www.koora-l.live/game/4750772",
-      "status": "live",
+      "status": "full time",
       "home_team": "Valencia",
       "away_team": "Osasuna",
       "score": {
@@ -371027,7 +371390,7 @@
           "player_out_s365_id": 39299
         },
         {
-          "minute": 87,
+          "minute": 86,
           "type": "substitution",
           "team": "away",
           "player": "Raul Garcia",
@@ -371038,7 +371401,7 @@
           "player_out_s365_id": 42614
         },
         {
-          "minute": 87,
+          "minute": 86,
           "type": "substitution",
           "team": "away",
           "player": "Iker Munoz",
@@ -371049,7 +371412,7 @@
           "player_out_s365_id": 5814
         },
         {
-          "minute": 87,
+          "minute": 86,
           "type": "substitution",
           "team": "away",
           "player": "Asier Osambela",
@@ -371101,7 +371464,7 @@
                 "clearances": 1,
                 "recoveries": 14
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0m04T04S049z0z0Y0%26dir%3drtl"
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dW01R02001f01102Q02002P04761Q03966Q0D1R020D1z0g0%26dir%3drtl"
             },
             {
               "name": "Jose Gaya",
@@ -371154,7 +371517,7 @@
                 },
                 "blocks": 2
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3d%255b04D04004v09z0z0z0V0%26dir%3drtl"
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3d022042200402002F0200E4200472702D0E2007D2E022E02D02004022E07H02F0400400200202M02S02K02z0z0X0%26dir%3drtl"
             },
             {
               "name": "Copete",
@@ -371210,7 +371573,7 @@
                   "pct": 100
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3d%255b04Q04F0404O0409%256004z0z0z0I0%26dir%3drtl"
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dX0200D2M020425070D252J020292922454J0D4079224I02D022442R0272002z0H02z0%255b0%26dir%3drtl"
             },
             {
               "name": "Cesar Tarrega",
@@ -371263,7 +371626,7 @@
                 },
                 "blocks": 2
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0s0909T0909O09D09z0P0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3di02z0G0200200202I04G04R02024D2K0D47470022M047242M0D2007922I0400D244720022L024D204D02Q02002F0%26dir%3drtl",
               "has_shot_chart": true
             },
             {
@@ -371326,7 +371689,7 @@
                   "pct": 50
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0d09z0x09g099D09F09009V0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0d02O02N02G02Y02K02O02E02D4E0202D02G02202F04J02072D02002D02F0299022007902004G0244020227440420%26dir%3drtl",
               "has_shot_chart": true
             },
             {
@@ -371382,7 +371745,7 @@
                 },
                 "blocks": 1
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dD0300303M030033I063K03030603F06L033z0E033U03T03O03003z006%255c0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dD02E02M02D042H042K02020402F04L022z0E022U02T02O02002z004E02W0%26dir%3drtl",
               "sub_off": 58
             },
             {
@@ -371451,7 +371814,7 @@
                   "pct": 50
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3d_09V09d0909z0009z0z0P0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dH02J02M0204004J02002D045N07502542N02902054N0522I02F0E2002022D02H04420024Q0204202F02E02D02D02E02M02252I02I0E2H02I022U02D0220%26dir%3drtl",
               "has_shot_chart": true
             },
             {
@@ -371508,7 +371871,7 @@
                 },
                 "blocks": 1
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0M04S09z0004h0404b04T04H04T04H0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3d02T02S0202K02H02H02204O024N07D04T04R0D242R02F02002G02002204029Q04E04K0202G02K02D022002T02H0%26dir%3drtl",
               "sub_off": 68
             },
             {
@@ -371570,7 +371933,7 @@
                   "pct": 54
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0e04x04094f0404004004Y0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0Q02b02%255b02O022P04002R02D022F02G022042027E04O02922I0200H204I024G02204D02%26dir%3drtl",
               "has_shot_chart": true,
               "sub_off": 68
             },
@@ -371623,7 +371986,7 @@
                   "pct": 44
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dZ03W03D033S030033L033%255c03%256003l0633Q0399N03003D03M030303%255c0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dZ02W02002202Q0220022L0272D02W024_02F02Q02T02722R049N02002D02M020202%255c0%26dir%3drtl",
               "has_shot_chart": true,
               "sub_off": 86
             },
@@ -371688,7 +372051,7 @@
                   "pct": 50
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dT04z0z0z0X044M04D09004M04D04%255c0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dN0202D04G02I0202O02N02D027202M02G02K02J02O0202Q04E02d02P020200200D2042I02D04002002H0204D022427202Q0D27%26dir%3drtl",
               "has_shot_chart": true
             }
           ],
@@ -371742,7 +372105,7 @@
                   "pct": 60
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0z0q02P02V02R04E0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0v02F02O04I0202S022002M02H04N022K02200204E0%26dir%3drtl",
               "has_shot_chart": true,
               "sub_on": 68
             },
@@ -371794,7 +372157,7 @@
                   "pct": 40
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3db02U02K02V02z0z0z0V0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dG02J02J02G02042K02E020400D2F02F02F02J02%255c02z0W02S02z0I0%26dir%3drtl",
               "has_shot_chart": true,
               "sub_on": 58
             },
@@ -371816,7 +372179,7 @@
                 },
                 "touches": 3
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0M02z0z0h0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0%255e02G02a02z0z0h0%26dir%3drtl",
               "sub_on": 86
             },
             {
@@ -371855,7 +372218,7 @@
                 },
                 "big_chances_scored": 1
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0z002z0E02U02Y0%26dir%3drtl",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0J04z0I02Z02L0202002002x02U02Y0%26dir%3drtl",
               "has_shot_chart": true,
               "sub_on": 68
             },
@@ -372037,7 +372400,7 @@
                   "pct": 100
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dY09z0g04U09U04z0z0D0%26dir%3dltr"
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dY04e022X02N025D0202M04492Q04952Q0445S022T02202z0R0%26dir%3dltr"
             },
             {
               "name": "Diego Rico",
@@ -372099,7 +372462,7 @@
                 },
                 "blocks": 1
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dF033003M03030363393D03N03z0z0z0z000%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dE03224D203D2F0343622334944603F02F024202002F020D2002F02G02I02002M023_02U02P02z0q0%26dir%3dltr",
               "has_shot_chart": true
             },
             {
@@ -372154,7 +372517,7 @@
                   "pct": 75
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0s049T0904z0z0d0%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dF01T01001N0131P01E01311011M0106941K0D101044301P030413Q011J01w01P01s0%26dir%3dltr",
               "has_shot_chart": true
             },
             {
@@ -372203,7 +372566,7 @@
                 },
                 "blocks": 1
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0K04l04f049j04_0%26dir%3dltr"
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3d002i02z0X07002S022N02F022P0D247002K02D049N02D04V0202024P04L0%26dir%3dltr"
             },
             {
               "name": "Valentin Rosier",
@@ -372266,7 +372629,7 @@
                   "pct": 50
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0O02d02U022O0200202E022H02F0D202L02002D020020242L0700409D0472%26dir%3dltr"
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0w02Q02d02U022E02J020027F022H042002442202K04E204220027072D0D2F0700477D0472%26dir%3dltr"
             },
             {
               "name": "Moi Gomez",
@@ -372333,7 +372696,7 @@
                   "pct": 33
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0H0490404z0D09z000404R044Q04t0%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3d04T0220474E0202D02D02E090200724K02702422J02D02020400702D02H02202004022K02D047Q022R0202D04002G04D04204402M0E2027N02004S0202D022Z0%26dir%3dltr",
               "has_shot_chart": true,
               "sub_off": 86
             },
@@ -372383,7 +372746,7 @@
                   "pct": 33
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dp04b09G04j04z0D04T044S04e04L0%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dL02c022002F02L042L04E020407g022L02E0202T02Q042D02N02020200202M0920724022002D0200407D04E02L02E02G0%26dir%3dltr",
               "sub_off": 86
             },
             {
@@ -372438,7 +372801,7 @@
                   "pct": 25
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dL099E09R09L09K09z0z0z0s0%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dE04090220477200202H020202040402J0202E024004D0202D0402D02E02002J0204D02D02Q02z0z0n02%26dir%3dltr",
               "has_shot_chart": true
             },
             {
@@ -372468,11 +372831,6 @@
                   "total": 25,
                   "pct": 80
                 },
-                "crosses": {
-                  "made": 1,
-                  "total": 1,
-                  "pct": 100
-                },
                 "dribbles": {
                   "made": 1,
                   "total": 4,
@@ -372501,7 +372859,7 @@
                   "pct": 40
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dF03F0603D03G0303006E063003L03M03W03E06D03f03Q03V03E03O0303e03q0%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dF02F0402D02E040202204E042002D02G022M0202F0202M0202202D02f02Q02V02E02O0202M02X02F04R02042V0%26dir%3dltr",
               "has_shot_chart": true,
               "sub_off": 71
             },
@@ -372555,7 +372913,7 @@
                   "pct": 33
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0z0V04%255c04%255e04V09H0%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dG0202S02T02S02z0z0H04002N02E022E02D02G09G02M04002202272O044022E0%26dir%3dltr",
               "sub_off": 58
             },
             {
@@ -372607,7 +372965,7 @@
                   "pct": 33
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0_03M03T033N03W03I03E03003M03E0339303z0Y0%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dY02F022x02M02T022L0202Q02F02I02E02004M0200242472V02z0E0%26dir%3dltr",
               "has_shot_chart": true,
               "sub_off": 86
             }
@@ -372640,7 +372998,7 @@
                   "pct": 100
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0j02z0z0K0%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0Q02Y02%255b02y02h02%26dir%3dltr",
               "sub_on": 86
             },
             {
@@ -372679,7 +373037,7 @@
                   "pct": 0
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0%255c04z0F04i02002x022%25600%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0G02U02l02S04S02E02Q0202R02S02T022%25600%26dir%3dltr",
               "sub_on": 71
             },
             {
@@ -372692,9 +373050,6 @@
               "position_detail": "Central Midfield",
               "minutes": 5,
               "stats": {
-                "xg": 0.18,
-                "shots_on_target": 1,
-                "xgot": 0.1,
                 "xa": 0.01,
                 "chances_created": 1,
                 "passes_final_third": 2,
@@ -372709,10 +373064,9 @@
                   "made": 1,
                   "total": 2,
                   "pct": 50
-                },
-                "big_chances_scored": 1
+                }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0m02z0z0H0%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0Y02O02E02b04z0K02T0%26dir%3dltr",
               "sub_on": 86
             },
             {
@@ -372733,7 +373087,6 @@
                 "shots_off_target": 1,
                 "xa": 0.2,
                 "chances_created": 2,
-                "dangerous_chances": 1,
                 "passes_final_third": 3,
                 "back_passes": 1,
                 "passes": {
@@ -372770,7 +373123,7 @@
                 "big_chances_scored": 1,
                 "blocks": 1
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0e0202W02M02z0f02T0202R02N0%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dT02z0Q0202W02M02z0E0202_02D024004J020202D022D02I0202F022D04%26dir%3dltr",
               "has_shot_chart": true,
               "sub_on": 58
             },
@@ -372812,7 +373165,7 @@
                   "pct": 0
                 }
               },
-              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3dz0z0z0z0F02o0%26dir%3dltr",
+              "heatmap": "https://imagecache.365scores.com/image/fetch/w_1080,q_auto:eco,f_webp/https%3a%2f%2fheatmap.365scores.com%2f%3fcompressed_data%3de02U02z0h02z0V02002002i0%26dir%3dltr",
               "has_shot_chart": true,
               "sub_on": 86
             },
@@ -372935,7 +373288,7 @@
       "match_id": 564761,
       "fd_competition_code": "PD",
       "s365_id": 4750772,
-      "recorded": false,
+      "recorded": true,
       "all_stats": {
         "yellow_cards": {
           "id": 1,
