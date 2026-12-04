@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-04T04:41:09.987690+00:00",
+    "last_synced": "2026-12-04T20:07:59.729366+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -13528,7 +13528,7 @@
         "winner": null
       },
       "utcDate": "2026-12-04T19:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -13561,11 +13561,11 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -13615,7 +13615,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 57054,
+          "name": "Mathieu Vernice",
+          "type": "REFEREE",
+          "nationality": "France"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,

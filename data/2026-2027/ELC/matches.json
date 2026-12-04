@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-04T04:41:28.438355+00:00",
+    "last_synced": "2026-12-04T20:08:11.750711+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -27016,7 +27016,7 @@
         "winner": null
       },
       "utcDate": "2026-12-04T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -27049,11 +27049,11 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -27103,7 +27103,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 11635,
+          "name": "Samuel Allison",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,

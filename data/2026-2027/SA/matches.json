@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-04T04:41:16.025878+00:00",
+    "last_synced": "2026-12-04T20:08:05.914564+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -16278,7 +16278,7 @@
         "winner": null
       },
       "utcDate": "2026-12-04T19:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -16311,11 +16311,11 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -16365,7 +16365,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 57868,
+          "name": "Matteo Marcenaro",
+          "type": "REFEREE",
+          "nationality": "Italy"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
