@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-04T20:07:53.713293+00:00",
+    "last_synced": "2026-12-04T23:23:48.128247+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -12415,7 +12415,7 @@
         "winner": null
       },
       "utcDate": "2026-12-04T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -12448,15 +12448,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -12502,7 +12502,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 57526,
+          "name": "Christian Dingert",
+          "type": "REFEREE",
+          "nationality": "Germany"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
