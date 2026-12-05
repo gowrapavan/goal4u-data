@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-05T14:57:20.574992+00:00",
+    "last_synced": "2026-12-05T21:38:31.776767+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -16380,131 +16380,6 @@
       }
     },
     {
-      "id": 560673,
-      "competition_code": "PL",
-      "area": {
-        "id": 2072,
-        "name": "England",
-        "code": "ENG",
-        "flag": "https://crests.football-data.org/770.svg"
-      },
-      "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "season": {
-        "id": 2502,
-        "startDate": "2026-08-21",
-        "endDate": "2027-05-30",
-        "currentMatchday": 14,
-        "winner": null
-      },
-      "utcDate": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "minute": null,
-      "injuryTime": null,
-      "attendance": null,
-      "venue": null,
-      "homeTeam": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "shortName": "Man United",
-        "tla": "MUN",
-        "crest": "https://crests.football-data.org/66.png",
-        "leagueRank": null,
-        "formation": null,
-        "coach": null,
-        "lineup": [],
-        "bench": []
-      },
-      "awayTeam": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "shortName": "Coventry City",
-        "tla": "COV",
-        "crest": "https://crests.football-data.org/1076.png",
-        "leagueRank": null,
-        "formation": null,
-        "coach": null,
-        "lineup": [],
-        "bench": []
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        }
-      },
-      "statistics": {
-        "home": {
-          "shots": null,
-          "shots_on_goal": null,
-          "shots_off_goal": null,
-          "possession": null,
-          "fouls": null,
-          "corner_kicks": null,
-          "yellow_cards": null,
-          "yellow_red_cards": null,
-          "red_cards": null,
-          "saves": null,
-          "offsides": null
-        },
-        "away": {
-          "shots": null,
-          "shots_on_goal": null,
-          "shots_off_goal": null,
-          "possession": null,
-          "fouls": null,
-          "corner_kicks": null,
-          "yellow_cards": null,
-          "yellow_red_cards": null,
-          "red_cards": null,
-          "saves": null,
-          "offsides": null
-        }
-      },
-      "goals": [],
-      "bookings": [],
-      "substitutions": [],
-      "referees": [
-        {
-          "id": 11423,
-          "name": "Andy Madley",
-          "type": "REFEREE",
-          "nationality": "England"
-        }
-      ],
-      "odds": {
-        "homeWin": null,
-        "draw": null,
-        "awayWin": null
-      }
-    },
-    {
       "id": 560674,
       "competition_code": "PL",
       "area": {
@@ -16528,7 +16403,7 @@
         "winner": null
       },
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -16561,15 +16436,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -16653,7 +16528,7 @@
         "winner": null
       },
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -16686,15 +16561,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -16778,7 +16653,7 @@
         "winner": null
       },
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -16811,15 +16686,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 3
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "regularTime": {
           "home": null,
@@ -16869,6 +16744,131 @@
         {
           "id": 11494,
           "name": "Stuart Attwell",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ],
+      "odds": {
+        "homeWin": null,
+        "draw": null,
+        "awayWin": null
+      }
+    },
+    {
+      "id": 560673,
+      "competition_code": "PL",
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "season": {
+        "id": 2502,
+        "startDate": "2026-08-21",
+        "endDate": "2027-05-30",
+        "currentMatchday": 14,
+        "winner": null
+      },
+      "utcDate": "2026-12-05T16:35:00Z",
+      "status": "FINISHED",
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "minute": null,
+      "injuryTime": null,
+      "attendance": null,
+      "venue": null,
+      "homeTeam": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "shortName": "Man United",
+        "tla": "MUN",
+        "crest": "https://crests.football-data.org/66.png",
+        "leagueRank": null,
+        "formation": null,
+        "coach": null,
+        "lineup": [],
+        "bench": []
+      },
+      "awayTeam": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "shortName": "Coventry City",
+        "tla": "COV",
+        "crest": "https://crests.football-data.org/1076.png",
+        "leagueRank": null,
+        "formation": null,
+        "coach": null,
+        "lineup": [],
+        "bench": []
+      },
+      "score": {
+        "winner": "HOME_TEAM",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 3,
+          "away": 1
+        },
+        "halfTime": {
+          "home": 3,
+          "away": 0
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        }
+      },
+      "statistics": {
+        "home": {
+          "shots": null,
+          "shots_on_goal": null,
+          "shots_off_goal": null,
+          "possession": null,
+          "fouls": null,
+          "corner_kicks": null,
+          "yellow_cards": null,
+          "yellow_red_cards": null,
+          "red_cards": null,
+          "saves": null,
+          "offsides": null
+        },
+        "away": {
+          "shots": null,
+          "shots_on_goal": null,
+          "shots_off_goal": null,
+          "possession": null,
+          "fouls": null,
+          "corner_kicks": null,
+          "yellow_cards": null,
+          "yellow_red_cards": null,
+          "red_cards": null,
+          "saves": null,
+          "offsides": null
+        }
+      },
+      "goals": [],
+      "bookings": [],
+      "substitutions": [],
+      "referees": [
+        {
+          "id": 11423,
+          "name": "Andy Madley",
           "type": "REFEREE",
           "nationality": "England"
         }
@@ -16990,7 +16990,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 11443,
+          "name": "Chris Kavanagh",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
@@ -17021,7 +17028,7 @@
         "winner": null
       },
       "utcDate": "2026-12-05T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -17054,15 +17061,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -17108,7 +17115,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 23568,
+          "name": "Jarred Gillett",
+          "type": "REFEREE",
+          "nationality": "Australia"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
