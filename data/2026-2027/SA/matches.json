@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-05T13:56:53.270090+00:00",
+    "last_synced": "2026-12-05T14:59:45.945312+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -16403,7 +16403,7 @@
         "winner": null
       },
       "utcDate": "2026-12-05T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -16436,15 +16436,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -16490,7 +16490,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 285240,
+          "name": "Edoardo Mazzoni",
+          "type": "REFEREE",
+          "nationality": "Italy"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
