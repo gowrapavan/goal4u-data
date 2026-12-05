@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-05T12:23:53.411488+00:00",
+    "last_synced": "2026-12-05T13:55:22.189009+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -17659,7 +17659,7 @@
         "winner": null
       },
       "utcDate": "2026-12-05T13:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -17692,15 +17692,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -17871,7 +17871,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 206211,
+          "name": "Jesús Gil Manzano",
+          "type": "REFEREE",
+          "nationality": "Spain"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
