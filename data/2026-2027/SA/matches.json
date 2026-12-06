@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-06T11:03:56.896975+00:00",
+    "last_synced": "2026-12-06T12:21:51.582923+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -16778,7 +16778,7 @@
         "winner": null
       },
       "utcDate": "2026-12-06T11:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -16811,11 +16811,11 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -16983,7 +16983,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 206189,
+          "name": "Juan Luca Sacchi",
+          "type": "REFEREE",
+          "nationality": "Italy"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
