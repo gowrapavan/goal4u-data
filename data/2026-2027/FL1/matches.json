@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-06T12:21:45.584905+00:00",
+    "last_synced": "2026-12-06T14:59:30.445153+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -14278,7 +14278,7 @@
         "winner": null
       },
       "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -14311,15 +14311,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -14490,7 +14490,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 57063,
+          "name": "Hakim Ben El Hadj Salem",
+          "type": "REFEREE",
+          "nationality": "France"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,

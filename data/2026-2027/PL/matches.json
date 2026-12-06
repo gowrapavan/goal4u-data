@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-06T12:21:27.636315+00:00",
+    "last_synced": "2026-12-06T14:54:27.443132+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -16278,7 +16278,7 @@
         "winner": null
       },
       "utcDate": "2026-12-05T12:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -16311,15 +16311,15 @@
         "bench": []
       },
       "score": {
-        "winner": "HOME_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 3,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -17153,7 +17153,7 @@
         "winner": null
       },
       "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -17186,11 +17186,11 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -17278,7 +17278,7 @@
         "winner": null
       },
       "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -17311,11 +17311,11 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -17490,7 +17490,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 11605,
+          "name": "Michael Oliver",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
