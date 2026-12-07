@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-07T17:56:55.938689+00:00",
+    "last_synced": "2026-12-07T23:54:53.687991+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -18659,7 +18659,7 @@
         "winner": null
       },
       "utcDate": "2026-12-07T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -18692,15 +18692,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 6,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -18746,7 +18746,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 214213,
+          "name": "Francisco Hernández Maeso",
+          "type": "REFEREE",
+          "nationality": "Spain"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
