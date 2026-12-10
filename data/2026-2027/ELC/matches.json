@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-09T19:47:55.655627+00:00",
+    "last_synced": "2026-12-10T12:10:58.063273+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -29528,7 +29528,7 @@
         "winner": null
       },
       "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "matchday": 20,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -29561,15 +29561,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -29653,7 +29653,7 @@
         "winner": null
       },
       "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "matchday": 20,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -29686,15 +29686,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -29903,7 +29903,7 @@
         "winner": null
       },
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "matchday": 20,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -29936,15 +29936,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -29990,7 +29990,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 113767,
+          "name": "Andrew Kitchen",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
