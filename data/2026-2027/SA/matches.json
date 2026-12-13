@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-13T00:44:59.599834+00:00",
+    "last_synced": "2026-12-13T10:54:01.810163+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -17517,11 +17517,11 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 14,
+        "currentMatchday": 15,
         "winner": null
       },
       "utcDate": "2026-12-11T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -17554,15 +17554,15 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 3
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "regularTime": {
           "home": null,
@@ -17892,7 +17892,7 @@
         "id": 2494,
         "startDate": "2026-08-23",
         "endDate": "2027-05-30",
-        "currentMatchday": 14,
+        "currentMatchday": 15,
         "winner": null
       },
       "utcDate": "2026-12-12T19:45:00Z",
@@ -18108,7 +18108,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 10977,
+          "name": "Fabio Maresca",
+          "type": "REFEREE",
+          "nationality": "Italy"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
