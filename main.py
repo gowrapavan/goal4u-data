@@ -142,6 +142,19 @@ def _run_tm_scraper(
     from tm_scraper.runner import run_season
     from tm_scraper.config_tm import LEAGUE_MAPPING
 
+    # safe_write() logs one INFO line per file under "workers.utils".  The TM scrape writes
+    # thousands of player files, so quieten that logger for this step only (and restore it
+    # afterwards so the other steps keep their normal "Wrote ..." lines).
+    _wu = logging.getLogger("workers.utils")
+    _wu_prev = _wu.level
+    _wu.setLevel(logging.WARNING)
+    try:
+        _run_tm_scraper_inner(season, competition, fullscrape, get_season_paths, run_season, LEAGUE_MAPPING)
+    finally:
+        _wu.setLevel(_wu_prev)
+
+
+def _run_tm_scraper_inner(season, competition, fullscrape, get_season_paths, run_season, LEAGUE_MAPPING) -> None:
     if season is not None:
         season_str = f"{season}-{season + 1}"
     else:
@@ -166,13 +179,27 @@ def _run_tm_scraper(
             run_season(code, season_str, force=fullscrape)
 
 
+def _run_videos(**_) -> None:
+    """YouTube highlight videos + Shorts -> data/videos/{videos,shorts}.json (workers/fetch_videos.py)."""
+    from workers.fetch_videos import load_keys, run
+
+    if not load_keys():
+        logger.warning("[videos] YOUTUBE_API_KEYS / YOUTUBE_API_KEY not set — skipping this step")
+        return
+    if run() != 0:
+        raise RuntimeError("videos step failed")
+
+
 # NOTE: the stream scraper is a separate project with its own main.py in
-# stream-scraping/ (its own core/ and scrapers/ too). It can be run on its own:
+# stream-scraping/ (its own core/ and scrapers/ too). It is NOT a step of this
+# pipeline — run it on its own:
 #     cd stream-scraping && python main.py
-# This step just launches that same main.py in a subprocess, so running
-# `python main.py --only stream_scraper` from here does the same thing.
+# In production it is run by .github/workflows/sync_stream_scraping.yml.
 # Output goes to stream-data/ next to this file. Set HTTPS_PROXY first if the
 # source sites are not reachable directly from your network.
+#
+# Likewise, match stats (stats.json, player ids, headshots) come from
+# workers/stats365.py, run by .github/workflows/stats365.yml — not from here.
 
 # ── Step registry ─────────────────────────────────────────────────────────────
 # Tuple: (name, short description, callable, [hard-dependency names])
@@ -212,6 +239,12 @@ STEPS = [
         "euro",
         "UEFA Euro all-in-one  (year from config.TOURNAMENT_YEARS['EC'])",
         _run_euro,
+        [],
+    ),
+    (
+        "videos",
+        "YouTube highlight videos + Shorts  (needs YOUTUBE_API_KEYS; skipped if unset)",
+        _run_videos,
         [],
     ),
 ]

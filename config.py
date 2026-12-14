@@ -1,12 +1,10 @@
 """
-config_reference.py — Reference config template.
+config.py — central configuration for every worker.
 
-This is NOT the file you run.  It documents exactly what keys / callables
-the refactored workers import from your real config.py so you can verify your
-config exports everything the new code needs.
-
-Copy the shape below into your actual config.py (keep your existing logic,
-just make sure these names exist and have the correct types).
+Everything the workers import lives here: the league list, tournament years,
+the season-rollover rule and the field-strip lists.  workers/stats365.py reads
+the rollover month from here too, so all workers always agree on which season
+folder is "current".
 """
 
 from __future__ import annotations

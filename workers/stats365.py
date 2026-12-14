@@ -34,9 +34,10 @@ Headshots
     A photo is only re-downloaded when 365 bumps its imageVersion.  The 365 "default
     silhouette" is detected and NOT saved.
 
-Season is chosen from today's date: a season runs Aug -> May, so
-    Aug 2026 .. Jul 2027  ->  2026-2027
-    Aug 2027 .. Jul 2028  ->  2027-2028     (June/July stay on the season that just ended)
+Season is chosen from today's date by config.get_current_season_start_year(), so it always
+matches the folder the other workers write to.  With the default rollover month (June):
+    Jun 2026 .. May 2027  ->  2026-2027
+    Jun 2027 .. May 2028  ->  2027-2028     (change _NEW_SEASON_FROM_MONTH in config.py to move it)
 
 Checkpoint (stats.json -> "status")
     "full time"  recorded: match finished and fully saved -> NEVER fetched again
@@ -97,7 +98,11 @@ import requests
 
 sys.path.insert(0, ".")
 
-from config import LEAGUE_COMPETITIONS  # type: ignore[import]
+from config import (  # type: ignore[import]
+    LEAGUE_COMPETITIONS,
+    _NEW_SEASON_FROM_MONTH,
+    get_current_season_start_year,
+)
 from workers.tournament_paths import get_data_paths, is_tournament
 from workers.utils import safe_write
 
@@ -118,7 +123,9 @@ S365_ALLSCORES = os.environ.get("S365_ALLSCORES_URL",
 # match_map.json ("comp365"); check that value once.
 S365_COMPETITION: dict[str, int] = {"SA": 17}
 
-SEASON_START_MONTH = 8          # season = Aug .. Jul  (Aug 2026 -> 2026-2027)
+# The season rollover month lives in config.py (single source of truth) so this worker
+# always targets the same season folder as every other worker.
+SEASON_START_MONTH = _NEW_SEASON_FROM_MONTH
 
 MATCH_WINDOW_MIN = 15           # kickoff tolerance (strict pass)
 WEAK_WINDOW_MIN = 5             # one-team-only fallback
@@ -220,9 +227,10 @@ def _out_of_time() -> bool:
 # ── Season by date ────────────────────────────────────────────────────────────
 
 def current_season_start_year(today: Optional[datetime] = None) -> int:
-    """Aug 2026 .. Jul 2027 -> 2026 ; Aug 2027 .. Jul 2028 -> 2027 ..."""
-    t = today or datetime.now(timezone.utc)
-    return t.year if t.month >= SEASON_START_MONTH else t.year - 1
+    """Jun 2026 .. May 2027 -> 2026 ; Jun 2027 .. May 2028 -> 2027 ...  (month set in config.py)"""
+    if today is None:
+        return get_current_season_start_year()
+    return today.year if today.month >= SEASON_START_MONTH else today.year - 1
 
 
 def season_label(start_year: int) -> str:

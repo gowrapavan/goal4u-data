@@ -8,8 +8,8 @@ name: Teams Sync
 # Run it manually once to create the 2026-2027 files.
 on:
   schedule:
-    - cron: "0 5 * 1,7,8,9 1"
-    - cron: "0 5 1 2,3,4,5,6,10,11,12 *"
+    - cron: "15 5 * 1,7,8,9 1"            # :15 -> not at the same minute as the live audit (:00/:30)
+    - cron: "15 5 1 2,3,4,5,6,10,11,12 *"
   workflow_dispatch:
 
 permissions:

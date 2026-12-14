@@ -2,7 +2,7 @@ name: Competition Stats Audit
 
 on:
   schedule:
-    - cron: "0 4 * * 1"
+    - cron: "15 4 * * 1"   # :15 -> not at the same minute as the live audit (:00/:30)
   workflow_dispatch:
 
 permissions:

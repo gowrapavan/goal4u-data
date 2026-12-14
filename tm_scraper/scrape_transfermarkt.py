@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """
-workers/scrape_transfermarkt.py
+tm_scraper/scrape_transfermarkt.py
+
+Standalone script (not part of main.py or any workflow).
 
 Scrapes the top 25 most valuable players from Transfermarkt, downloads their
 profile pictures into an assets/ folder, and stores the full structured JSON.
 
 Usage:
-    python -m workers.scrape_transfermarkt
+    python -m tm_scraper.scrape_transfermarkt
 """
 
 from __future__ import annotations
@@ -20,8 +22,8 @@ from bs4 import BeautifulSoup
 
 sys.path.insert(0, ".")
 
-from workers.cf_fetcher import fetch_html as _cf_fetch_html
-from workers.utils import safe_write
+from tm_scraper.cf_fetcher import fetch_html as _cf_fetch_html
+from tm_scraper.utils import safe_write
 
 logger = logging.getLogger("scrape_tm")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")

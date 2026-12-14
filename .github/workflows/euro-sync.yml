@@ -3,7 +3,9 @@ name: Euro Sync
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */6 * * *"
+    # staggered (:45) so it never fires at the same minute as the other workflows
+    # that share the football-data.org API key (10 requests/min limit per key)
+    - cron: "45 */6 * * *"
 
 permissions:
   contents: write

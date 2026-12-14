@@ -14,6 +14,16 @@ from typing import Any
 
 import requests
 
+# Optional: load a local .env (FOOTBALL_DATA_API_KEY, WEBSHARE_PROXY_URL, ...) for local runs.
+# Never overrides variables that are already set, and silently does nothing if python-dotenv
+# is not installed (e.g. the stats365 workflow only installs requests + curl_cffi) or there is
+# no .env file (GitHub Actions passes secrets as real environment variables).
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
+
 logger = logging.getLogger(__name__)
 
 # Minimum gap between consecutive API requests on the free tier.
@@ -142,15 +152,18 @@ def fetch(
 
 # ── SAFE FILE WRITER ──────────────────────────────────────────────────────────
 
-def safe_write(path: str, data: Any) -> bool:
+def safe_write(path: str, data: Any, source: str = "football-data.org v4") -> bool:
     """
     Atomically write `data` to `path` as pretty-printed JSON.
 
     Envelope format:
         {
-          "_meta": { "last_synced": "<ISO-8601>", "source": "football-data.org v4" },
+          "_meta": { "last_synced": "<ISO-8601>", "source": "<source>" },
           "data":  <data>
         }
+
+    `source` defaults to "football-data.org v4"; pass another label for data that
+    comes from somewhere else (e.g. "YouTube Data API v3").
 
     Guarantees:
       • data=None  →  log error, do NOT touch the existing file, return False.
@@ -168,7 +181,7 @@ def safe_write(path: str, data: Any) -> bool:
     payload = {
         "_meta": {
             "last_synced": datetime.now(timezone.utc).isoformat(),
-            "source":      "football-data.org v4",
+            "source":      source,
         },
         "data": data,
     }

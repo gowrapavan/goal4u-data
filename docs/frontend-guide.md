@@ -2,6 +2,26 @@
 
 > Everything a UI developer needs to know about where data lives, what shape it's in, and how to consume it.
 
+> **⚠️ Update — match stats source changed.**
+> The yallashoot scraper this guide was originally written around is gone. Match stats are now produced by
+> `workers/stats365.py` (365scores data via koora-l, run by `.github/workflows/stats365.yml`). What that means
+> for the sections below:
+>
+> - **`stats.json` keeps the same keys** (`scraped_at`, `source_url`, `status`, `home_team`, `away_team`, `score`,
+>   `stats`, `events`, `lineups`, `match_id`, `fd_competition_code`), so existing UI code keeps working.
+>   `source_url` now points at koora-l instead of yallashoot. Entries also carry **extra optional fields**:
+>   `s365_id`, `all_stats`, `venue`, `referee`, `player_of_the_match`, `predictions`, `top_performers`, `shots`
+>   (shot map with xG), and lineup players gain `id` (football-data player id), `s365_id`, `stats`, `heatmap`,
+>   `minutes`. Treat all of these as optional.
+> - **`match_stats_links.json` no longer exists.** It is replaced by **`match_map.json`**
+>   (`{matches: {fd_match_id: {s365_id, ...}}, teams: {...}, comp365, unmatched: [...]}`) — internal plumbing, not for rendering.
+> - **Player headshots** are saved as `public/headshot/{football-data player id}.png` (a player with no photo simply has no file).
+> - **Leagues only:** stats are no longer produced for World Cup / Euro, so `stats.json` under the tournament folders
+>   is not updated any more.
+> - Identity maps live in `data/player_map_365.json` (and optional manual fixes in `data/player_overrides_365.json`).
+>
+> Where the text below still says "yallashoot", read "365scores / koora-l".
+
 ---
 
 ## Table of Contents
@@ -860,26 +880,30 @@ Tournament years are fixed in `config.TOURNAMENT_YEARS` — currently `WC: 2026`
 
 ## How Data Gets Here (Pipeline Summary)
 
-The pipeline runs via `python main.py` or via individual worker scripts. Steps run in this order:
+The pipeline runs via `python main.py` or via individual worker scripts. `main.py` steps run in this order:
 
 ```
 1. competitions   → writes competitionInfo.json, standing.json, topScorer.json
 2. teams          → writes teams.json
 3. tm_scraper     → Transfermarkt enrichment (separate data folder — see below)
 4. matches        → writes matches.json
-5. match_links    → writes match_stats_links.json  (needs matches.json to exist first)
-6. match_stats    → writes stats.json              (needs match_stats_links.json first)
-7. worldcup       → writes all 7 files into data/world-cup/world-cup-{year}/
-8. euro           → writes all 7 files into data/euros/euro-{year}/
+5. worldcup       → writes competitionInfo / matches / teams / standing / scorers into data/world-cup/world-cup-{year}/
+6. euro           → writes the same files into data/euros/euro-{year}/
 ```
 
-You can run any single step in isolation:
+Match stats are **not** a `main.py` step. They are produced separately, after `matches.json` exists:
+
+```bash
+python -m workers.stats365                      # map ids -> match_map.json, then stats -> stats.json
+python -m workers.stats365 --competition PL     # one league
+```
+
+You can run any single `main.py` step in isolation:
 
 ```bash
 python main.py --only matches --competition PL        # PL matches only
 python main.py --only worldcup --mode standings       # WC standings only
-python main.py --only match_stats --workers 12        # parallel stats scrape
-python main.py --only match_stats --force             # re-scrape all matches
+python main.py --only tm_scraper --fullscrape         # re-fetch all Transfermarkt data
 ```
 
 ### Audit mode (incremental updates)

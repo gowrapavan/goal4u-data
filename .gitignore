@@ -4,6 +4,8 @@ stream-data/
 
 # Ignore local environment credentials and documentation artifacts
 .env
+.env.*
+!.env.example
 *.zip
 
 # === Python Environment Clutter ===
@@ -18,7 +20,8 @@ env/
 
 # === System Noise ===
 .DS_Store
-Thumbs.db*.py[cod]
+Thumbs.db
+*.py[cod]
 *.tmp
 .vscode/
 .idea/
