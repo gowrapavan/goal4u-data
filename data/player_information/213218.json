@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_synced": "2026-07-01T15:28:28.739759+00:00",
-    "source": "football-data.org v4"
+    "last_synced": "2026-12-16T08:17:37.401688+00:00",
+    "source": "transfermarkt.co.in"
   },
   "data": {
     "player_id": "213218",
@@ -9,12 +9,18 @@
     "tm_url": "https://www.transfermarkt.co.in/cheikh-sabaly/profil/spieler/568696",
     "image_path": "/assets/player_images/213218.jpg",
     "details": {
-      "market_value": "₹ 24 Cr",
+      "market_value": "₹ 33.00 Cr",
       "mv_last_update": "02/06/2026",
       "shirt_number": "7",
       "is_captain": false,
-      "achievements": [],
-      "name_in_home_country": "Cheikh Tidiane Sabaly",
+      "achievements": [
+        {
+          "trophy": "Africa Cup winner",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/105.png?lm=1791356618"
+        }
+      ],
+      "full_name": "Cheikh Tidiane Sabaly",
       "date_of_birth_age": "04/03/1999 (27)",
       "place_of_birth": "Kolda",
       "height": "1,68 m",
@@ -44,6 +50,14 @@
         "translations": "{\"headline\":\"Transfer history \",\"infotext\":\"This is the transfer history of Cheikh Sabaly. The flag next to each club indicates the country of the club's league.\",\"transferHistory\":\"Transfer history\",\"upcomingTransfers\":\"Upcoming transfer\",\"feesum\":\"Total transfer fees\",\"season\":\"Season\",\"date\":\"Date\",\"clubFrom\":\"Left\",\"clubTo\":\"Joined\",\"marketValue\":\"MV\",\"transferFee\":\"Fee\",\"transferMapLinkText\":\"Explore the transfer history on a map\",\"loan\":\"loan transfer\"}"
       }
     },
-    "trophies": []
+    "trophies": [
+      {
+        "name": "Africa Cup winner",
+        "safe_name": "africa_cup_winner",
+        "count": "1",
+        "local_path": "/assets/trophies/africa_cup_winner.jpg",
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/105.png"
+      }
+    ]
   }
 }

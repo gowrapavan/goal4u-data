@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_synced": "2026-06-25T17:32:47.973192+00:00",
-    "source": "football-data.org v4"
+    "last_synced": "2026-12-16T07:57:56.047184+00:00",
+    "source": "transfermarkt.co.in"
   },
   "data": {
     "player_id": "176932",
@@ -9,24 +9,48 @@
     "tm_url": "https://www.transfermarkt.co.in/paul-wanner/profil/spieler/900909",
     "image_path": "/assets/player_images/176932.jpg",
     "details": {
-      "market_value": "₹176 Cr Last update: 28/05/2026",
+      "market_value": "₹ 242.00 Cr",
+      "mv_last_update": "04/12/2026",
       "shirt_number": "10",
+      "is_captain": false,
+      "achievements": [
+        {
+          "trophy": "German Champion",
+          "count": "2",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/10.png?lm=1791356647"
+        },
+        {
+          "trophy": "Dutch champion",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/16.png?lm=1791356678"
+        }
+      ],
       "date_of_birth_age": "23/12/2005 (20)",
       "place_of_birth": "Dornbirn",
       "height": "1,85 m",
-      "citizenship": "Austria Germany",
-      "position": "Midfield - Central Midfield",
+      "citizenship": [
+        "Austria",
+        "Germany"
+      ],
+      "position": "Central Midfield",
       "foot": "left",
       "player_agent": "11WINS",
-      "current_club": "PSV Eindhoven",
+      "current_club_name": "",
+      "current_club_url": "/psv-eindhoven/startseite/verein/383",
       "joined": "22/08/2025",
       "contract_expires": "30/06/2030",
       "outfitter": "adidas",
       "social_media": [
         "http://www.instagram.com/paul_wanner_/"
       ],
+      "national_caps": "9",
+      "national_goals": "0",
+      "other_positions": [
+        "Attacking Midfield",
+        "Right Winger"
+      ],
       "youth_clubs": "SV Amtzell, FV Ravensburg (-2018), FC Bayern München (2018-1/2022)",
-      "further_information": "At 16 years and 15 days, the youngest Bundesliga player in the history of FC Bayern Munich. \r At 16 years and 15 days, second-youngest player in Bundesliga history. \r Father from Germany, mother from Austria.             Paul Wanner is the son of Klaus Wanner (Retired).Paul Wanner is the cousin of Jannik Wanner (Livingston FC).",
+      "further_information": "At 16 years and 15 days, the youngest Bundesliga player in the history of FC Bayern Munich. At 16 years and 15 days, second-youngest player in Bundesliga history. Father from Germany, mother from Austria. Paul Wanner is the son of Klaus Wanner (Retired).Paul Wanner is the cousin of Jannik Wanner (SKN St. Pölten).",
       "transfer_component_metadata": {
         "player-id": "900909",
         "translations": "{\"headline\":\"Transfer history \",\"infotext\":\"This is the transfer history of Paul Wanner. The flag next to each club indicates the country of the club's league.\",\"transferHistory\":\"Transfer history\",\"upcomingTransfers\":\"Upcoming transfer\",\"feesum\":\"Total transfer fees\",\"season\":\"Season\",\"date\":\"Date\",\"clubFrom\":\"Left\",\"clubTo\":\"Joined\",\"marketValue\":\"MV\",\"transferFee\":\"Fee\",\"transferMapLinkText\":\"Explore the transfer history on a map\",\"loan\":\"loan transfer\"}"
@@ -38,14 +62,14 @@
         "safe_name": "german_champion",
         "count": "2",
         "local_path": "/assets/trophies/german_champion.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/10.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/10.png"
       },
       {
         "name": "Dutch champion",
         "safe_name": "dutch_champion",
         "count": "1",
         "local_path": "/assets/trophies/dutch_champion.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/16.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/16.png"
       }
     ]
   }

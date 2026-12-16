@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_synced": "2026-06-25T17:43:55.889693+00:00",
-    "source": "football-data.org v4"
+    "last_synced": "2026-12-16T07:58:47.643110+00:00",
+    "source": "transfermarkt.co.in"
   },
   "data": {
     "player_id": "8635",
@@ -9,13 +9,29 @@
     "tm_url": "https://www.transfermarkt.co.in/ludovic-butelle/profil/spieler/12029",
     "image_path": "/assets/player_images/8635.jpg",
     "details": {
+      "is_captain": false,
+      "achievements": [
+        {
+          "trophy": "Belgian champion",
+          "count": "2",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/18.png?lm=1791356639"
+        },
+        {
+          "trophy": "Belgian Super Cup Winner",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/488.png?lm=1791356640"
+        }
+      ],
       "date_of_birth_age": "03/04/1983 (43)",
       "place_of_birth": "Reims",
       "height": "1,88 m",
-      "citizenship": "France",
+      "citizenship": [
+        "France"
+      ],
       "position": "Goalkeeper",
       "foot": "left",
-      "current_club": "Olympique Charleville Prix Ardenne Mét.",
+      "current_club_name": "",
+      "current_club_url": "/olympique-charleville-prix-ardenne-met-/startseite/verein/121141",
       "joined": "23/07/2025",
       "contract_expires": "30/06/2027",
       "last_contract_extension": "17/06/2026",
@@ -23,6 +39,10 @@
       "social_media": [
         "http://www.instagram.com/butellos/"
       ],
+      "national_caps": "2",
+      "national_goals": "0",
+      "national_team_name": "France U21",
+      "national_team_url": "/frankreich-u21/startseite/verein/9323",
       "youth_clubs": "FC Carnot Chatillons (1992-1996), MJEP Cormontreuil (1996-2000), FC Metz (2000-2001)",
       "transfer_component_metadata": {
         "player-id": "12029",
@@ -35,14 +55,14 @@
         "safe_name": "belgian_champion",
         "count": "2",
         "local_path": "/assets/trophies/belgian_champion.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/18.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/18.png"
       },
       {
         "name": "Belgian Super Cup Winner",
         "safe_name": "belgian_super_cup_winner",
         "count": "1",
         "local_path": "/assets/trophies/belgian_super_cup_winner.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/488.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/488.png"
       }
     ]
   }

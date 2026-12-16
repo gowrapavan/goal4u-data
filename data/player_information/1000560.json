@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_synced": "2026-07-01T10:21:11.643759+00:00",
-    "source": "football-data.org v4"
+    "last_synced": "2026-12-16T08:11:23.054391+00:00",
+    "source": "transfermarkt.co.in"
   },
   "data": {
     "player_id": 1000560,
@@ -9,10 +9,22 @@
     "tm_url": "https://www.transfermarkt.co.in/bendeguz-kovacs/profil/spieler/1129402",
     "image_path": "/assets/player_images/1000560.jpg",
     "details": {
-      "market_value": "₹ 12 Cr",
-      "mv_last_update": "21/05/2026",
+      "market_value": "₹ 27.50 Cr",
+      "mv_last_update": "04/12/2026",
+      "shirt_number": "18",
       "is_captain": false,
-      "achievements": [],
+      "achievements": [
+        {
+          "trophy": "Dutch Cup winner",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/151.png?lm=1791356678"
+        },
+        {
+          "trophy": "Dutch Super Cup winner",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/288.png?lm=1791356678"
+        }
+      ],
       "date_of_birth_age": "31/03/2007 (19)",
       "place_of_birth": "Fehérgyarmat",
       "height": "1,99 m",
@@ -23,19 +35,37 @@
       "foot": "left",
       "player_agent": "LEADERBROCK",
       "current_club_name": "",
-      "current_club_url": "/az-alkmaar-u21/startseite/verein/11368",
-      "joined": "01/01/2026",
-      "contract_expires": "30/06/2028",
-      "national_caps": "2",
+      "current_club_url": "/az-alkmaar/startseite/verein/1090",
+      "joined": "27/07/2026",
+      "contract_expires": "30/06/2029",
+      "contract_option": "club option 1 year",
+      "last_contract_extension": "27/07/2026",
+      "2nd_club": "AZ Alkmaar U21",
+      "national_caps": "3",
       "national_goals": "0",
-      "national_team_name": "Hungary",
-      "national_team_url": "/ungarn/startseite/verein/3468",
-      "youth_clubs": "Fiatal Gyémántok SK (2015-2018), Debreceni VSC (2018-2021), ARC Alphen aan den Rijn (2021-2023), Ajax Amsterdam (2023-2025), AZ Alkmaar (2025-)",
+      "national_team_name": "Hungary U21",
+      "national_team_url": "/ungarn-u21/startseite/verein/22514",
+      "youth_clubs": "Fiatal Gyémántok SK (2015-2018), Debreceni VSC (2018-2021), ARC Alphen aan den Rijn (2021-2023), Ajax Amsterdam (2023-2025), AZ Alkmaar (2025-12/2025)",
       "transfer_component_metadata": {
         "player-id": "1129402",
         "translations": "{\"headline\":\"Transfer history \",\"infotext\":\"This is the transfer history of Bendeg\\u00faz Kov\\u00e1cs. The flag next to each club indicates the country of the club's league.\",\"transferHistory\":\"Transfer history\",\"upcomingTransfers\":\"Upcoming transfer\",\"feesum\":\"Total transfer fees\",\"season\":\"Season\",\"date\":\"Date\",\"clubFrom\":\"Left\",\"clubTo\":\"Joined\",\"marketValue\":\"MV\",\"transferFee\":\"Fee\",\"transferMapLinkText\":\"Explore the transfer history on a map\",\"loan\":\"loan transfer\"}"
       }
     },
-    "trophies": []
+    "trophies": [
+      {
+        "name": "Dutch Cup winner",
+        "safe_name": "dutch_cup_winner",
+        "count": "1",
+        "local_path": "/assets/trophies/dutch_cup_winner.jpg",
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/151.png"
+      },
+      {
+        "name": "Dutch Super Cup winner",
+        "safe_name": "dutch_super_cup_winner",
+        "count": "1",
+        "local_path": "/assets/trophies/dutch_super_cup_winner.jpg",
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/288.png"
+      }
+    ]
   }
 }

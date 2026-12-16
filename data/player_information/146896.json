@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_synced": "2026-06-25T16:53:07.022580+00:00",
-    "source": "football-data.org v4"
+    "last_synced": "2026-12-16T07:56:20.488401+00:00",
+    "source": "transfermarkt.co.in"
   },
   "data": {
     "player_id": "146896",
@@ -9,21 +9,40 @@
     "tm_url": "https://www.transfermarkt.co.in/bojan-miovski/profil/spieler/476219",
     "image_path": "/assets/player_images/146896.jpg",
     "details": {
-      "market_value": "₹20 Cr Last update: 20/05/2026",
+      "market_value": "₹ 22.00 Cr",
+      "mv_last_update": "07/12/2026",
       "shirt_number": "28",
-      "name_in_home_country": "Бојан Миовски",
+      "is_captain": false,
+      "achievements": [
+        {
+          "trophy": "Scottish league cup winner",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/88.png?lm=1791356701"
+        }
+      ],
+      "full_name": "Бојан Миовски",
       "date_of_birth_age": "24/06/1999 (27)",
       "place_of_birth": "Štip",
       "height": "1,89 m",
-      "citizenship": "North Macedonia",
-      "position": "Attack - Centre-Forward",
+      "citizenship": [
+        "North Macedonia"
+      ],
+      "position": "Centre-Forward",
       "foot": "left",
-      "player_agent": "Sport Interactive ...",
-      "current_club": "Rangers FC",
+      "player_agent": "no agent",
+      "current_club_name": "",
+      "current_club_url": "/rangers-fc/startseite/verein/124",
       "joined": "30/08/2025",
       "contract_expires": "30/06/2029",
+      "contract_option": "club option 1 year",
       "social_media": [
         "http://www.instagram.com/miovskibojan/"
+      ],
+      "national_caps": "45",
+      "national_goals": "9",
+      "other_positions": [
+        "Second Striker",
+        "Left Winger"
       ],
       "youth_clubs": "FK Mal Ajax - Stip",
       "transfer_component_metadata": {
@@ -31,6 +50,14 @@
         "translations": "{\"headline\":\"Transfer history \",\"infotext\":\"This is the transfer history of Bojan Miovski. The flag next to each club indicates the country of the club's league.\",\"transferHistory\":\"Transfer history\",\"upcomingTransfers\":\"Upcoming transfer\",\"feesum\":\"Total transfer fees\",\"season\":\"Season\",\"date\":\"Date\",\"clubFrom\":\"Left\",\"clubTo\":\"Joined\",\"marketValue\":\"MV\",\"transferFee\":\"Fee\",\"transferMapLinkText\":\"Explore the transfer history on a map\",\"loan\":\"loan transfer\"}"
       }
     },
-    "trophies": []
+    "trophies": [
+      {
+        "name": "Scottish league cup winner",
+        "safe_name": "scottish_league_cup_winner",
+        "count": "1",
+        "local_path": "/assets/trophies/scottish_league_cup_winner.jpg",
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/88.png"
+      }
+    ]
   }
 }

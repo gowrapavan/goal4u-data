@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_synced": "2026-06-25T17:30:32.152030+00:00",
-    "source": "football-data.org v4"
+    "last_synced": "2026-12-16T07:57:41.634610+00:00",
+    "source": "transfermarkt.co.in"
   },
   "data": {
     "player_id": "261553",
@@ -10,13 +10,40 @@
     "image_path": "/assets/player_images/261553.jpg",
     "details": {
       "shirt_number": "32",
+      "is_captain": false,
+      "achievements": [
+        {
+          "trophy": "German Under-19 Bundesliga champion",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/81.png?lm=1791356647"
+        },
+        {
+          "trophy": "German Under-19 cup winner",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/82.png?lm=1791356647"
+        },
+        {
+          "trophy": "German Under-19 Bundesliga South/South-west champion",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/default.png?lm=4711"
+        },
+        {
+          "trophy": "German Regionalliga Southwest Champion",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/701.png?lm=1791356648"
+        }
+      ],
       "date_of_birth_age": "21/12/2005 (20)",
       "place_of_birth": "Stuttgart",
       "height": "1,92 m",
-      "citizenship": "Germany",
+      "citizenship": [
+        "Germany"
+      ],
       "position": "Goalkeeper",
+      "foot": "right",
       "player_agent": "fair-sport GmbH",
-      "current_club": "TSG 1899 Hoffenheim II",
+      "current_club_name": "",
+      "current_club_url": "/tsg-1899-hoffenheim-ii/startseite/verein/983",
       "joined": "01/07/2024",
       "contract_expires": "30/06/2027",
       "last_contract_extension": "23/04/2026",
@@ -33,21 +60,28 @@
         "safe_name": "german_under_19_bundesliga_champion",
         "count": "1",
         "local_path": "/assets/trophies/german_under_19_bundesliga_champion.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/81.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/81.png"
       },
       {
         "name": "German Under-19 cup winner",
         "safe_name": "german_under_19_cup_winner",
         "count": "1",
         "local_path": "/assets/trophies/german_under_19_cup_winner.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/82.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/82.png"
+      },
+      {
+        "name": "German Under-19 Bundesliga South/South-west champion",
+        "safe_name": "german_under_19_bundesliga_southsouth_west_champion",
+        "count": "1",
+        "local_path": "/assets/trophies/german_under_19_bundesliga_southsouth_west_champion.jpg",
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/default.png"
       },
       {
         "name": "German Regionalliga Southwest Champion",
         "safe_name": "german_regionalliga_southwest_champion",
         "count": "1",
         "local_path": "/assets/trophies/german_regionalliga_southwest_champion.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/701.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/701.png"
       }
     ]
   }

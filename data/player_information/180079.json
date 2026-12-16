@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_synced": "2026-07-01T14:57:40.946143+00:00",
-    "source": "football-data.org v4"
+    "last_synced": "2026-12-16T08:14:37.561204+00:00",
+    "source": "transfermarkt.co.in"
   },
   "data": {
     "player_id": "180079",
@@ -9,19 +9,29 @@
     "tm_url": "https://www.transfermarkt.co.in/maxi-gomez/profil/spieler/396894",
     "image_path": "/assets/player_images/180079.jpg",
     "details": {
-      "market_value": "₹ 16 Cr",
+      "market_value": "₹ 22.00 Cr",
       "mv_last_update": "01/06/2026",
       "shirt_number": "9",
       "is_captain": false,
       "achievements": [
         {
+          "trophy": "Top goal scorer",
+          "count": "1",
+          "img_url": "data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw=="
+        },
+        {
           "trophy": "Uruguayan champion",
           "count": "1",
-          "img_url": "https://tmssl.akamaized.net//images/erfolge/header/251.png?lm=1767143424"
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/251.png?lm=1791356699"
+        },
+        {
+          "trophy": "Uruguayan Cup Winner",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/927.png?lm=1791356699"
         }
       ],
-      "name_in_home_country": "Maximiliano Gómez González",
-      "date_of_birth_age": "14/08/1996 (29)",
+      "full_name": "Maximiliano Gómez González",
+      "date_of_birth_age": "14/08/1996 (30)",
       "place_of_birth": "Paysandú",
       "height": "1,86 m",
       "citizenship": [
@@ -33,7 +43,8 @@
       "current_club_name": "",
       "current_club_url": "/club-nacional/startseite/verein/866",
       "joined": "01/07/2025",
-      "contract_expires": "31/12/2026",
+      "contract_expires": "31/12/2027",
+      "last_contract_extension": "31/07/2026",
       "social_media": [
         "http://twitter.com/gomez_maxi9",
         "http://instagram.com/maxi_gomez9/"
@@ -51,11 +62,25 @@
     },
     "trophies": [
       {
+        "name": "Top goal scorer",
+        "safe_name": "top_goal_scorer",
+        "count": "1",
+        "local_path": "/assets/trophies/top_goal_scorer.jpg",
+        "source_url": "https://img.a.transfermarkt.technology/titel/medium/5.png"
+      },
+      {
         "name": "Uruguayan champion",
         "safe_name": "uruguayan_champion",
         "count": "1",
         "local_path": "/assets/trophies/uruguayan_champion.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/251.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/251.png"
+      },
+      {
+        "name": "Uruguayan Cup Winner",
+        "safe_name": "uruguayan_cup_winner",
+        "count": "1",
+        "local_path": "/assets/trophies/uruguayan_cup_winner.jpg",
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/927.png"
       }
     ]
   }

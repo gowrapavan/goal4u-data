@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_synced": "2026-06-25T17:32:21.764667+00:00",
-    "source": "football-data.org v4"
+    "last_synced": "2026-12-16T07:57:50.218968+00:00",
+    "source": "transfermarkt.co.in"
   },
   "data": {
     "player_id": "9886",
@@ -9,16 +9,36 @@
     "tm_url": "https://www.transfermarkt.co.in/sascha-burchert/profil/spieler/36898",
     "image_path": "/assets/player_images/9886.jpg",
     "details": {
-      "date_of_birth_age": "30/10/1989 (36)",
+      "is_captain": false,
+      "achievements": [
+        {
+          "trophy": "German second tier champion",
+          "count": "3",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/378.png?lm=1791356648"
+        },
+        {
+          "trophy": "German Under-17 Bundesliga champion",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/179.png?lm=1791356648"
+        }
+      ],
+      "date_of_birth_age": "30/10/1989 (37)",
       "place_of_birth": "Berlin",
       "height": "1,87 m",
-      "citizenship": "Germany",
+      "citizenship": [
+        "Germany"
+      ],
       "position": "Goalkeeper",
       "foot": "right",
       "player_agent": "SEG",
-      "current_club": "Retired",
+      "current_club_name": "",
+      "current_club_url": "/retired/startseite/verein/123",
       "joined": "01/07/2025",
       "contract_expires": "-",
+      "national_caps": "2",
+      "national_goals": "0",
+      "national_team_name": "Germany U20",
+      "national_team_url": "/deutschland-u20/startseite/verein/5709",
       "youth_clubs": "Wartenberger SV (1994-2002), Hertha BSC (2002-2008)",
       "further_information": "Sascha Burchert is the brother of Nico Burchert (Goalkeeping Coach SC Paderborn 07).",
       "transfer_component_metadata": {
@@ -32,14 +52,14 @@
         "safe_name": "german_second_tier_champion",
         "count": "3",
         "local_path": "/assets/trophies/german_second_tier_champion.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/378.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/378.png"
       },
       {
         "name": "German Under-17 Bundesliga champion",
         "safe_name": "german_under_17_bundesliga_champion",
         "count": "1",
         "local_path": "/assets/trophies/german_under_17_bundesliga_champion.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/179.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/179.png"
       }
     ]
   }

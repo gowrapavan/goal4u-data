@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_synced": "2026-07-01T09:58:02.854548+00:00",
-    "source": "football-data.org v4"
+    "last_synced": "2026-12-16T08:08:21.153539+00:00",
+    "source": "transfermarkt.co.in"
   },
   "data": {
     "player_id": 1000233,
@@ -9,15 +9,20 @@
     "tm_url": "https://www.transfermarkt.co.in/mikkel-bro-hansen/profil/spieler/1189915",
     "image_path": "/assets/player_images/1000233.jpg",
     "details": {
-      "market_value": "₹ 6.4 Cr",
-      "mv_last_update": "28/05/2026",
-      "shirt_number": "77",
+      "market_value": "₹ 33.00 Cr",
+      "mv_last_update": "04/12/2026",
+      "shirt_number": "23",
       "is_captain": false,
       "achievements": [
         {
+          "trophy": "Norwegian champion",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/295.png?lm=1791356678"
+        },
+        {
           "trophy": "Norwegian cup winner",
           "count": "1",
-          "img_url": "https://tmssl.akamaized.net//images/erfolge/header/294.png?lm=1461847499"
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/294.png?lm=1791356678"
         }
       ],
       "date_of_birth_age": "25/01/2009 (17)",
@@ -30,18 +35,17 @@
       "foot": "right",
       "player_agent": "SEG",
       "current_club_name": "",
-      "current_club_url": "/fk-bodo-glimt/startseite/verein/501",
-      "joined": "06/02/2025",
-      "contract_expires": "30/06/2027",
+      "current_club_url": "/psv-eindhoven/startseite/verein/383",
+      "joined": "02/09/2026",
+      "contract_expires": "30/06/2029",
+      "2nd_club": "PSV Eindhoven U21",
       "national_caps": "16",
       "national_goals": "13",
-      "national_team_name": "Denmark U17",
-      "national_team_url": "/danemark-u17/startseite/verein/20901",
       "other_positions": [
         "Left Winger",
         "Attacking Midfield"
       ],
-      "youth_clubs": "Lystrup iF, FC Midtjylland",
+      "youth_clubs": "Lystrup iF, FC Midtjylland, Aarhus GF (-2025)",
       "transfer_component_metadata": {
         "player-id": "1189915",
         "translations": "{\"headline\":\"Transfer history \",\"infotext\":\"This is the transfer history of Mikkel Bro Hansen. The flag next to each club indicates the country of the club's league.\",\"transferHistory\":\"Transfer history\",\"upcomingTransfers\":\"Upcoming transfer\",\"feesum\":\"Total transfer fees\",\"season\":\"Season\",\"date\":\"Date\",\"clubFrom\":\"Left\",\"clubTo\":\"Joined\",\"marketValue\":\"MV\",\"transferFee\":\"Fee\",\"transferMapLinkText\":\"Explore the transfer history on a map\",\"loan\":\"loan transfer\"}"
@@ -49,11 +53,18 @@
     },
     "trophies": [
       {
+        "name": "Norwegian champion",
+        "safe_name": "norwegian_champion",
+        "count": "1",
+        "local_path": "/assets/trophies/norwegian_champion.jpg",
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/295.png"
+      },
+      {
         "name": "Norwegian cup winner",
         "safe_name": "norwegian_cup_winner",
         "count": "1",
         "local_path": "/assets/trophies/norwegian_cup_winner.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/294.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/294.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_synced": "2026-06-26T05:06:31.696233+00:00",
-    "source": "football-data.org v4"
+    "last_synced": "2026-12-16T08:01:56.593297+00:00",
+    "source": "transfermarkt.co.in"
   },
   "data": {
     "player_id": "150893",
@@ -9,12 +9,18 @@
     "tm_url": "https://www.transfermarkt.co.in/melker-ellborg/profil/spieler/605426",
     "image_path": "/assets/player_images/150893.jpg",
     "details": {
-      "market_value": "₹ 24 Cr",
+      "market_value": "₹ 33.00 Cr",
       "mv_last_update": "03/06/2026",
       "shirt_number": "31",
       "is_captain": false,
-      "achievements": [],
-      "name_in_home_country": "Melker Åke Ellborg",
+      "achievements": [
+        {
+          "trophy": "Swedish champion",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/121.png?lm=1791356686"
+        }
+      ],
+      "full_name": "Melker Åke Ellborg",
       "date_of_birth_age": "22/05/2003 (23)",
       "place_of_birth": "Kalmar",
       "height": "1,91 m",
@@ -36,6 +42,14 @@
         "translations": "{\"headline\":\"Transfer history \",\"infotext\":\"This is the transfer history of Melker Ellborg. The flag next to each club indicates the country of the club's league.\",\"transferHistory\":\"Transfer history\",\"upcomingTransfers\":\"Upcoming transfer\",\"feesum\":\"Total transfer fees\",\"season\":\"Season\",\"date\":\"Date\",\"clubFrom\":\"Left\",\"clubTo\":\"Joined\",\"marketValue\":\"MV\",\"transferFee\":\"Fee\",\"transferMapLinkText\":\"Explore the transfer history on a map\",\"loan\":\"loan transfer\"}"
       }
     },
-    "trophies": []
+    "trophies": [
+      {
+        "name": "Swedish champion",
+        "safe_name": "swedish_champion",
+        "count": "1",
+        "local_path": "/assets/trophies/swedish_champion.jpg",
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/121.png"
+      }
+    ]
   }
 }

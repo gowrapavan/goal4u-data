@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_synced": "2026-06-25T15:55:20.480133+00:00",
-    "source": "football-data.org v4"
+    "last_synced": "2026-12-16T07:55:40.520588+00:00",
+    "source": "transfermarkt.co.in"
   },
   "data": {
     "player_id": "8137",
@@ -9,15 +9,31 @@
     "tm_url": "https://www.transfermarkt.co.in/wayne-hennessey/profil/spieler/45494",
     "image_path": "/assets/player_images/8137.jpg",
     "details": {
-      "name_in_home_country": "Wayne Robert Hennessey",
+      "is_captain": false,
+      "achievements": [
+        {
+          "trophy": "English 2nd tier champion",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/869.png?lm=1791356701"
+        },
+        {
+          "trophy": "English 3rd tier champion",
+          "count": "1",
+          "img_url": "https://img.a.transfermarkt.technology/erfolge/header/870.png?lm=1791356701"
+        }
+      ],
+      "full_name": "Wayne Robert Hennessey",
       "date_of_birth_age": "24/01/1987 (39)",
       "place_of_birth": "Beaumaris",
       "height": "1,98 m",
-      "citizenship": "Wales",
+      "citizenship": [
+        "Wales"
+      ],
       "position": "Goalkeeper",
       "foot": "right",
       "player_agent": "CAA Stellar",
-      "current_club": "Retired",
+      "current_club_name": "",
+      "current_club_url": "/retired/startseite/verein/123",
       "joined": "16/07/2025",
       "contract_expires": "-",
       "outfitter": "Nike",
@@ -25,7 +41,12 @@
         "http://twitter.com/WayneHennessey1",
         "http://www.instagram.com/waynehennessey/"
       ],
+      "national_caps": "109",
+      "national_goals": "0",
+      "national_team_name": "Wales",
+      "national_team_url": "/wales/startseite/verein/3864",
       "youth_clubs": "Manchester City (-2003), Wolverhampton Wanderers (2003-2006)",
+      "further_information": "Wayne Hennessey is the cousin of Terry Hennessey (---).",
       "transfer_component_metadata": {
         "player-id": "45494",
         "translations": "{\"headline\":\"Transfer history \",\"infotext\":\"This is the transfer history of Wayne Hennessey. The flag next to each club indicates the country of the club's league.\",\"transferHistory\":\"Transfer history\",\"upcomingTransfers\":\"Upcoming transfer\",\"feesum\":\"Total transfer fees\",\"season\":\"Season\",\"date\":\"Date\",\"clubFrom\":\"Left\",\"clubTo\":\"Joined\",\"marketValue\":\"MV\",\"transferFee\":\"Fee\",\"transferMapLinkText\":\"Explore the transfer history on a map\",\"loan\":\"loan transfer\"}"
@@ -37,14 +58,14 @@
         "safe_name": "english_2nd_tier_champion",
         "count": "1",
         "local_path": "/assets/trophies/english_2nd_tier_champion.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/869.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/869.png"
       },
       {
         "name": "English 3rd tier champion",
         "safe_name": "english_3rd_tier_champion",
         "count": "1",
         "local_path": "/assets/trophies/english_3rd_tier_champion.jpg",
-        "source_url": "https://tmssl.akamaized.net//images/erfolge/medium/870.png"
+        "source_url": "https://img.a.transfermarkt.technology/erfolge/medium/870.png"
       }
     ]
   }
