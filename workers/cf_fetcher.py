@@ -27,10 +27,49 @@ from __future__ import annotations
 import logging
 import os
 import random
+import sys
+import threading
 import time
 from typing import Optional
 
 logger = logging.getLogger("cf_fetcher")
+
+_warned: set[str] = set()
+
+
+def _warn_once(key: str, message: str) -> None:
+    """Log a warning the first time only (these fire on every request otherwise)."""
+    if key not in _warned:
+        _warned.add(key)
+        logger.warning(message)
+
+
+# Why the last fetch_html() call on THIS thread failed, e.g. "direct: HTTP 403; proxy: ProxyError".
+_tl = threading.local()
+_PERMANENT_STATUSES = {404, 410}      # the page does not exist — retrying / proxies / browsers cannot help
+_PLAYWRIGHT_BROKEN = False            # set when Playwright is installed but its browser is not
+
+
+def _reset_reason() -> None:
+    _tl.reasons = []
+
+
+def _note(tag: str, text: str) -> None:
+    reasons = getattr(_tl, "reasons", None)
+    if reasons is None:
+        reasons = _tl.reasons = []
+    item = f"{tag}: {text}"
+    if item not in reasons:
+        reasons.append(item)
+
+
+def last_failure_reason() -> str:
+    """Why the most recent fetch_html() call on this thread returned None ('' if it did not fail)."""
+    return "; ".join(getattr(_tl, "reasons", []) or [])
+
+
+def _permanently_missing() -> bool:
+    return any(f"HTTP {s}" in r for r in getattr(_tl, "reasons", []) for s in _PERMANENT_STATUSES)
 
 # ── Config ────────────────────────────────────────────────────────────────────
 
@@ -140,14 +179,46 @@ def _fetch_with_playwright(url: str) -> Optional[str]:
             return html
 
     except ImportError:
-        logger.debug("[Playwright] Not installed — skipping")
+        _warn_once(
+            "playwright",
+            "[Playwright] is not installed — the browser fallback is unavailable "
+            "(pip install playwright playwright-stealth && playwright install chromium)",
+        )
         return None
     except Exception as exc:
-        logger.warning("[Playwright] Failed: %s", exc)
+        global _PLAYWRIGHT_BROKEN
+        msg = str(exc)
+        if "Executable doesn't exist" in msg or "playwright install" in msg:
+            _PLAYWRIGHT_BROKEN = True
+            _warn_once(
+                "playwright-browser",
+                "[Playwright] is installed but its browser is not — browser fallback disabled for this run. "
+                "To enable it:  playwright install chromium   (or set SKIP_PLAYWRIGHT=true to silence this)",
+            )
+            _note("playwright", "browser not installed")
+        else:
+            first_line = (msg.splitlines() or [""])[0][:200]
+            logger.warning("[Playwright] Failed: %s", first_line)
+            _note("playwright", first_line)
         return None
 
 
 # ── Method 2: curl_cffi TLS impersonation ────────────────────────────────────
+
+# Browser profiles this curl_cffi build rejected ("Impersonating chrome118 is not supported").
+# Newer curl_cffi releases drop old Chrome versions, so we learn which ones are unusable at
+# runtime instead of hard-coding it, and fall back to the generic "chrome" alias (= newest supported).
+_BAD_IMPERSONATE: set[str] = set()
+
+
+def _pick_impersonation() -> str:
+    usable = [v for v in _CHROME_VERSIONS if v not in _BAD_IMPERSONATE]
+    return random.choice(usable) if usable else "chrome"
+
+
+def _is_impersonate_error(exc: Exception) -> bool:
+    return type(exc).__name__ == "ImpersonateError" or "Impersonating" in str(exc)
+
 
 def _fetch_with_curl_cffi(url: str, proxy: Optional[str] = None) -> Optional[str]:
     """
@@ -157,45 +228,66 @@ def _fetch_with_curl_cffi(url: str, proxy: Optional[str] = None) -> Optional[str
     """
     try:
         from curl_cffi import requests as cffi_requests
-
-        impersonate = random.choice(_CHROME_VERSIONS)
-        session = cffi_requests.Session(impersonate=impersonate)
-
-        proxies = {"http": proxy, "https": proxy} if proxy else None
-
-        for attempt in range(1, _MAX_RETRIES + 1):
-            try:
-                resp = session.get(
-                    url,
-                    timeout=_HTTP_TIMEOUT,
-                    proxies=proxies,
-                    headers={
-                        "Accept-Language": "en-US,en;q=0.9",
-                        "Referer": "https://www.google.com/",
-                        "DNT": "1",
-                    },
-                )
-
-                if resp.status_code == 200:
-                    # Reject CF challenge HTML
-                    if "just a moment" in resp.text[:500].lower():
-                        logger.debug("[curl_cffi] Got CF challenge page — not useful")
-                        return None
-                    logger.info("[curl_cffi] ✓ %s (attempt %d)", url, attempt)
-                    return resp.text
-
-                logger.debug("[curl_cffi] HTTP %d on attempt %d", resp.status_code, attempt)
-                time.sleep(5 * attempt)
-
-            except Exception as e:
-                logger.debug("[curl_cffi] Error attempt %d: %s", attempt, e)
-                time.sleep(5 * attempt)
-
-        return None
-
     except ImportError:
-        logger.debug("[curl_cffi] Not installed — skipping")
+        _warn_once(
+            "curl_cffi",
+            "[curl_cffi] is NOT installed for this Python (%s) — pages cannot be fetched. "
+            "Fix:  \"%s\" -m pip install -r requirements.txt" % (sys.executable, sys.executable),
+        )
         return None
+
+    tag = "proxy" if proxy else "direct"
+    proxies = {"http": proxy, "https": proxy} if proxy else None
+    impersonate = _pick_impersonation()
+    session = cffi_requests.Session(impersonate=impersonate)
+
+    attempt = 0
+    while attempt < _MAX_RETRIES:
+        attempt += 1
+        try:
+            resp = session.get(
+                url,
+                timeout=_HTTP_TIMEOUT,
+                proxies=proxies,
+                headers={
+                    "Accept-Language": "en-US,en;q=0.9",
+                    "Referer": "https://www.google.com/",
+                    "DNT": "1",
+                },
+            )
+
+            if resp.status_code == 200:
+                # Reject CF challenge HTML
+                if "just a moment" in resp.text[:500].lower():
+                    logger.debug("[curl_cffi] Got CF challenge page — not useful")
+                    _note(tag, "Cloudflare challenge page")
+                    return None
+                logger.info("[curl_cffi] ✓ %s (attempt %d)", url, attempt)
+                return resp.text
+
+            logger.debug("[curl_cffi] HTTP %d on attempt %d", resp.status_code, attempt)
+            _note(tag, f"HTTP {resp.status_code}")
+            if resp.status_code in _PERMANENT_STATUSES:
+                return None                       # page does not exist: retrying is pointless
+            if attempt < _MAX_RETRIES:
+                time.sleep(5 * attempt)
+
+        except Exception as e:                    # noqa: BLE001
+            if _is_impersonate_error(e) and impersonate != "chrome":
+                # Not a network problem: this browser profile is unsupported by the installed
+                # curl_cffi. Remember that, switch profile and retry without using up an attempt.
+                _BAD_IMPERSONATE.add(impersonate)
+                logger.debug("[curl_cffi] %s unsupported by this curl_cffi — switching", impersonate)
+                impersonate = _pick_impersonation()
+                session = cffi_requests.Session(impersonate=impersonate)
+                attempt -= 1
+                continue
+            logger.debug("[curl_cffi] Error attempt %d: %s", attempt, e)
+            _note(tag, f"{type(e).__name__}: {str(e)[:80]}")
+            if attempt < _MAX_RETRIES:
+                time.sleep(5 * attempt)
+
+    return None
 
 
 # ── Method 3: Webshare Rotating Endpoint ─────────────────────────────────────
@@ -208,7 +300,8 @@ def _fetch_with_webshare_proxy(url: str) -> Optional[str]:
     proxy_url = os.environ.get("WEBSHARE_PROXY_URL")
 
     if not proxy_url:
-        logger.warning("[Webshare] WEBSHARE_PROXY_URL env var is not set. Skipping proxy fallback.")
+        _warn_once("webshare", "[Webshare] WEBSHARE_PROXY_URL is not set — proxy fallback disabled "
+                               "(optional; only needed if direct requests get blocked)")
         return None
 
     logger.info("[Webshare] Trying request via rotating proxy endpoint...")
@@ -259,12 +352,15 @@ def fetch_html(url: str, retries: int = 2) -> Optional[str]:
         HTML string on success, None if all methods fail.
     """
     is_ci = os.environ.get("CI", "").lower() in ("true", "1", "yes")
+    _reset_reason()
 
     # ── 1. Fast path: curl_cffi direct (no proxy) ──
     logger.info("[fetch_html] curl_cffi attempt for %s", url)
     html = _fetch_with_curl_cffi(url)
     if html:
         return html
+    if _permanently_missing():       # HTTP 404/410 — no proxy or browser will make it appear
+        return None
 
     # ── 2. curl_cffi through Webshare rotating proxy ──
     # This is empirically the method that bypasses this site's CF rules
@@ -280,6 +376,8 @@ def fetch_html(url: str, retries: int = 2) -> Optional[str]:
     default_skip = "true" if is_ci else "false"
     skip_playwright = os.environ.get("SKIP_PLAYWRIGHT", default_skip).lower() in ("1", "true", "yes")
 
+    if _PLAYWRIGHT_BROKEN:
+        return None
     if skip_playwright:
         logger.warning(
             "[fetch_html] curl_cffi + Webshare both failed for %s — "
@@ -292,6 +390,8 @@ def fetch_html(url: str, retries: int = 2) -> Optional[str]:
         html = _fetch_with_playwright(url)
         if html:
             return html
+        if _PLAYWRIGHT_BROKEN:
+            break
         if attempt < retries:
             sleep_s = 10 * attempt
             logger.info("[fetch_html] Playwright failed — sleeping %ds before retry", sleep_s)

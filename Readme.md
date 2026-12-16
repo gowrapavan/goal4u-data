@@ -184,9 +184,26 @@ cd stream-scraping && python main.py
 | `python -m workers.stats365 [--competition CODE] [--mode all\|map\|stats\|images\|remap]` | Match stats, player ids, headshots |
 | `python -m workers.fetch_videos [--only videos\|shorts] [--channel UC_ID] [--days N] [--dry-run]` | YouTube highlight videos + Shorts (sharded dataset) |
 | `python -m workers.fetch_videos --import FILE [--kind videos\|shorts]` | Load an old single-file videos JSON into the dataset |
+| `python -m tm_scraper.runner --players-only [--older-than DAYS] [--limit N] [--player-ids ID …] [--no-trophies] [--workers N]` | Refresh **only** the existing player profiles + trophies (see below) |
 | `python -m tm_scraper.cup_runner --competition CL\|EURO\|WC --season <saison_id>` | Cup + national-team Transfermarkt data (manual) |
 | `python -m tm_scraper.scrape_transfermarkt` | Top-25 most valuable players snapshot (manual) |
 | `cd stream-scraping && python main.py [--only SOURCE]` | Stream links |
+
+### Transfermarkt scraper in one minute
+
+`python main.py --only tm_scraper` runs, per league: **(1)** build id indexes from every `teams.json` on disk → **(2)** the 7 league-info pages → **(3)** the league's team list page → **(4)** each team page (metadata, trophies, squad links) → **(5)** each player of that team, matched *by name* to a squad link, then profile + trophies pages → `data/player_information/{football-data id}.json`. Files that already hold data are skipped unless `--fullscrape` is given. Because every player is discovered through step 3→4, **if the league team list page fails, no player is updated** — even for players already on disk.
+
+To update only players, skip all of that. Each player file stores its own `tm_url`, so:
+
+```bash
+python -m tm_scraper.runner --players-only                       # every player file on disk
+python -m tm_scraper.runner --players-only --older-than 7 --limit 300   # the 300 stalest, if not updated in 7 days
+python -m tm_scraper.runner --players-only --player-ids 3188 3326       # specific players
+```
+
+It never touches `league_info/` or `team_informations/`, never overwrites good data with a failed or empty page, and refreshes the stalest files first. A player is only updated if **both** its profile and trophies pages were fetched; otherwise the file is left untouched (never half-fresh) and retried on the next run, stalest first (a trophies page that returns 404 is fine — the old trophies are kept). Every failure prints its reason, e.g. `(direct: HTTP 403; proxy: ProxyError)`. A page that returns HTTP 404/410 is reported as "page gone" and skipped immediately (no retries, no proxy, no browser); it does not count as a block. It stops early (exit code 1) if the first 15 requests all fail, or if 30 in a row fail after earlier successes (Transfermarkt is probably rate-limiting you — wait, or lower `--workers`, then re-run the same command; it resumes with the stalest files). Portraits are only downloaded if missing. Keep `--workers` modest (default 6) — it is one IP talking to Transfermarkt.
+
+Values in a local `.env` (including `WEBSHARE_PROXY_URL`) are loaded automatically, so a proxy set there is used. **Locally you need** `pip install -r requirements.txt` in the same Python you run it with (`curl_cffi` does the fetching; Playwright is only a slow last-resort fallback). If `curl_cffi` is missing, the scraper now says so once, with the exact command to fix it.
 
 ---
 

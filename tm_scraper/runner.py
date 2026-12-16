@@ -59,11 +59,13 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
-from threading import Lock
+from threading import Event, Lock
 
 from tm_scraper.config_tm import (
     BASE_DATA_DIR, PLAYER_IMAGES_DIR, TROPHY_IMAGES_DIR,
@@ -74,7 +76,7 @@ from tm_scraper.config_tm import (
     league_all_champions_url, league_championship_managers_url,
     league_market_values_url, league_players_of_year_url,
 )
-from tm_scraper.cf_fetcher import fetch_html
+from tm_scraper.cf_fetcher import fetch_html, last_failure_reason
 from tm_scraper.utils import safe_write
 from tm_scraper.tm_parsers import (
     parse_league_metadata, parse_league_teams,
@@ -97,6 +99,15 @@ for _noisy in ("cf_fetcher", "tm_scraper.utils", "urllib3"):
     logging.getLogger(_noisy).setLevel(logging.WARNING)
 
 _trophy_lock = Lock()
+
+TM_SOURCE = "transfermarkt.co.in"      # written into _meta.source of player files
+
+
+def _unwrap(raw):
+    """safe_write() stores {"_meta": …, "data": <record>} — return just the record."""
+    if isinstance(raw, dict) and "_meta" in raw and "data" in raw:
+        return raw["data"]
+    return raw
 
 
 # ── Skip / force helpers ──────────────────────────────────────────────────────
@@ -361,7 +372,9 @@ def _scrape_player(p: dict, tm_players: dict, force: bool = False) -> dict | Non
     # Resume / skip: already processed and has real data
     if not force and _file_has_data(player_file):
         try:
-            return json.loads(player_file.read_text(encoding="utf-8"))
+            # unwrap the {_meta, data} envelope — otherwise the caller cannot find "player_id"
+            # and silently drops this player from the squad roster on resumed runs
+            return _unwrap(json.loads(player_file.read_text(encoding="utf-8")))
         except Exception:
             pass  # corrupt → fall through and re-fetch
 
@@ -408,7 +421,7 @@ def _scrape_player(p: dict, tm_players: dict, force: bool = False) -> dict | Non
         "trophies":   p_trophies,
     }
 
-    safe_write(str(player_file), record)
+    safe_write(str(player_file), record, source=TM_SOURCE)
     logger.info("  [✓] Player: %s", p_name)
     return record
 
@@ -582,8 +595,195 @@ def run_season(league_code: str, season: str, force: bool = False) -> None:
     logger.info("════ Done: %s %s ════", league_code, season)
 
 
+# ── Players-only refresh ──────────────────────────────────────────────────────
+#
+# Re-fetches *existing* player profiles straight from the Transfermarkt URL stored in
+# each data/player_information/{id}.json ("tm_url").  No league page, no team page and no
+# name matching are needed, so it works even when those pages fail, and it never touches
+# league_info/ or team_informations/.
+
+ABORT_AFTER_FAILURES = 15    # stop early if this many requests in a row fail and none ever worked
+ABORT_AFTER_STREAK   = 30    # ... or this many in a row after earlier successes (rate-limited / blocked)
+_PROFILE_NOISE_KEYS = {"is_captain", "achievements"}
+
+
+def _profile_looks_valid(details: dict) -> bool:
+    """parse_player_full_info() always returns is_captain/achievements, even for an error page."""
+    return len([k for k in details if k not in _PROFILE_NOISE_KEYS]) >= 2
+
+
+def _last_synced(raw) -> datetime | None:
+    try:
+        ts = datetime.fromisoformat(raw["_meta"]["last_synced"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    return ts if ts.tzinfo else ts.replace(tzinfo=timezone.utc)
+
+
+def _fetch_libs_problem() -> str | None:
+    """None if at least one fetch library is importable, else a message that says how to fix it."""
+    for mod in ("curl_cffi", "playwright"):
+        try:
+            __import__(mod)
+            return None
+        except ImportError:
+            pass
+    return (f"Neither curl_cffi nor Playwright is installed for this Python ({sys.executable}), "
+            f"so no page can be fetched.\n  Fix:  \"{sys.executable}\" -m pip install -r requirements.txt")
+
+
+def _refresh_one(path: Path, record: dict, with_trophies: bool, stop: Event) -> str:
+    """Refresh one player file.  Returns 'updated' | 'missing' (page 404) | 'failed' | 'aborted'."""
+    if stop.is_set():
+        return "aborted"
+    p_id  = str(record.get("player_id") or path.stem)
+    name  = record.get("name", p_id)
+    p_url = record["tm_url"]
+
+    html = fetch_html(p_url)
+    if not html:
+        reason = last_failure_reason()
+        if "HTTP 404" in reason or "HTTP 410" in reason:
+            logger.warning("  [-] %s: page no longer exists (%s) — keeping the old record", name, reason)
+            return "missing"
+        logger.warning("  [-] %s: could not fetch profile page%s", name, f" ({reason})" if reason else "")
+        return "failed"
+
+    details = parse_player_full_info(html)
+    if not _profile_looks_valid(details):
+        logger.warning("  [-] %s: page fetched but no profile data found — keeping the old record", name)
+        return "failed"
+
+    new = dict(record)
+    new["details"] = details
+
+    # image: download_asset() skips files already on disk (portraits never change)
+    img_url = extract_player_image(html)
+    if img_url and download_asset(img_url, PLAYER_IMAGES_DIR / f"{p_id}.jpg"):
+        new["image_path"] = f"/assets/player_images/{p_id}.jpg"
+
+    if with_trophies:
+        t_html = fetch_html(p_url.replace("/profil/", "/erfolge/"))
+        if not t_html:
+            reason = last_failure_reason()
+            if "HTTP 404" not in reason and "HTTP 410" not in reason:
+                # Do not save a half-fresh record (new profile, stale trophies) that would then look
+                # "up to date": leave the file untouched so it is retried, stalest first, on the next run.
+                logger.warning("  [-] %s: trophies page failed%s — not updating this player yet",
+                               name, f" ({reason})" if reason else "")
+                return "failed"
+        trophies = parse_trophies(t_html) if t_html else []
+        if trophies:                       # a player cannot lose trophies: keep the old list otherwise
+            new["trophies"] = trophies
+            for pt in trophies:
+                if pt.get("source_url"):
+                    download_asset(pt["source_url"], TROPHY_IMAGES_DIR / f"{pt['safe_name']}.jpg", use_lock=True)
+
+    safe_write(str(path), new, source=TM_SOURCE)
+    logger.info("  [✓] Updated: %s", name)
+    return "updated"
+
+
+def refresh_players(
+    player_ids: list[str] | None = None,
+    older_than_days: float | None = None,
+    limit: int | None = None,
+    with_trophies: bool = True,
+    workers: int = 6,
+) -> dict[str, int]:
+    """
+    Re-fetch existing player profiles (and trophies) from their stored tm_url.
+
+    player_ids       only these football-data player ids (default: every file)
+    older_than_days  skip files synced more recently than this
+    limit            refresh at most N players — the stalest ones first
+    workers          concurrent requests (keep this modest: it is one IP hitting Transfermarkt)
+
+    Failed fetches never overwrite good data.  Returns counts:
+    total / no_url / fresh / updated / failed / aborted.
+    """
+    counts = {k: 0 for k in ("total", "no_url", "fresh", "updated", "missing", "failed", "aborted")}
+    wanted = {str(i) for i in player_ids} if player_ids else None
+    cutoff = datetime.now(timezone.utc) - timedelta(days=older_than_days) if older_than_days else None
+    oldest = datetime.min.replace(tzinfo=timezone.utc)
+
+    todo: list[tuple[datetime, Path, dict]] = []
+    for path in sorted(PLAYER_INFO_DIR.glob("*.json")):
+        if wanted is not None and path.stem not in wanted:
+            continue
+        try:
+            raw = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            logger.warning("  [-] %s is unreadable — skipping", path.name)
+            continue
+        record = _unwrap(raw)
+        if not isinstance(record, dict):
+            continue
+        counts["total"] += 1
+        if not record.get("tm_url"):
+            counts["no_url"] += 1
+            continue
+        synced = _last_synced(raw)
+        if cutoff and synced and synced >= cutoff:
+            counts["fresh"] += 1
+            continue
+        todo.append((synced or oldest, path, record))
+
+    todo.sort(key=lambda t: t[0])                      # stalest first
+    if limit is not None:
+        todo = todo[:max(limit, 0)]
+
+    logger.info("[players] %d player files found, %d to refresh (%d fresh, %d without tm_url)",
+                counts["total"], len(todo), counts["fresh"], counts["no_url"])
+    if not todo:
+        return counts
+
+    stop, lock = Event(), Lock()
+    state = {"ok": 0, "streak": 0, "done": 0}
+
+    def work(item) -> str:
+        _, path, record = item
+        try:
+            res = _refresh_one(path, record, with_trophies, stop)
+        except Exception as exc:                       # noqa: BLE001
+            logger.error("  [CRITICAL] %s: %s", path.name, exc, exc_info=True)
+            res = "failed"
+        with lock:
+            state["done"] += 1
+            if res == "updated":
+                state["ok"], state["streak"] = state["ok"] + 1, 0
+            elif res == "failed":
+                state["streak"] += 1
+                limit_n = ABORT_AFTER_FAILURES if state["ok"] == 0 else ABORT_AFTER_STREAK
+                if state["streak"] >= limit_n and not stop.is_set():
+                    stop.set()
+                    if state["ok"] == 0:
+                        logger.error(
+                            "[players] The first %d requests ALL failed — Transfermarkt is unreachable or blocking "
+                            "this machine (see the reasons above). Check that curl_cffi is installed "
+                            "(pip install -r requirements.txt) and the proxy settings. Stopping early; nothing "
+                            "was overwritten.", state["streak"])
+                    else:
+                        logger.error(
+                            "[players] %d requests in a row failed after %d successes — Transfermarkt is probably "
+                            "rate-limiting this IP. Stopping. Wait a while (or lower --workers) and re-run the same "
+                            "command: it resumes with the stalest files.", state["streak"], state["ok"])
+            if res != "aborted" and state["done"] % 25 == 0:
+                logger.info("[players] progress %d/%d  (updated %d)", state["done"], len(todo), state["ok"])
+        return res
+
+    with ThreadPoolExecutor(max_workers=max(1, workers), thread_name_prefix="refresh") as pool:
+        for res in pool.map(work, todo):
+            counts[res] += 1
+
+    logger.info("[players] done — updated %d, page gone (404) %d, failed %d, not attempted %d, skipped %d fresh / %d without tm_url",
+                counts["updated"], counts["missing"], counts["failed"], counts["aborted"], counts["fresh"], counts["no_url"])
+    return counts
+
+
 # ── CLI ───────────────────────────────────────────────────────────────────────
-if __name__ == "__main__":
+
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Transfermarkt scraper",
         formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -597,25 +797,42 @@ Examples:
 
   # Full re-scrape — overwrite all JSON data (images always skipped if on disk)
   python -m tm_scraper.runner --season 2024-2025 --fullscrape
+
+  # ONLY update player information (profile + trophies) of players already on disk
+  python -m tm_scraper.runner --players-only
+  python -m tm_scraper.runner --players-only --older-than 7 --limit 300   # 300 stalest, if >7 days old
+  python -m tm_scraper.runner --players-only --player-ids 3188 3326       # specific players
         """,
     )
-    parser.add_argument(
-        "--season", default="2024-2025",
-        help="Season string, e.g. 2024-2025",
-    )
-    parser.add_argument(
-        "--leagues", nargs="+", default=list(LEAGUE_MAPPING.keys()),
-        help="League codes to process, e.g. PD PL SA BL1 FL1",
-    )
+    parser.add_argument("--season", default="2024-2025", help="Season string, e.g. 2024-2025")
+    parser.add_argument("--leagues", nargs="+", default=list(LEAGUE_MAPPING.keys()),
+                        help="League codes to process, e.g. PD PL SA BL1 FL1")
     parser.add_argument(
         "--fullscrape", action="store_true", default=False,
-        help=(
-            "Re-fetch and overwrite all JSON data files even if they already "
-            "exist and have data. Image assets are always skipped if already "
-            "on disk regardless of this flag."
-        ),
+        help=("Re-fetch and overwrite all JSON data files even if they already exist and have data. "
+              "Image assets are always skipped if already on disk regardless of this flag."),
     )
-    args = parser.parse_args()
+    g = parser.add_argument_group("players-only mode (ignores --season / --leagues)")
+    g.add_argument("--players-only", action="store_true",
+                   help="Only refresh data/player_information/*.json from each file's stored tm_url")
+    g.add_argument("--player-ids", nargs="+", metavar="ID", help="only these football-data player ids")
+    g.add_argument("--older-than", type=float, metavar="DAYS", help="skip players refreshed within the last DAYS days")
+    g.add_argument("--limit", type=int, metavar="N", help="refresh at most N players (stalest first)")
+    g.add_argument("--no-trophies", action="store_true", help="skip the trophies page (half the requests)")
+    g.add_argument("--workers", type=int, default=6, help="concurrent requests (default 6)")
+    args = parser.parse_args(argv)
+
+    if args.players_only:
+        problem = _fetch_libs_problem()
+        if problem:
+            logger.error(problem)
+            return 1
+        counts = refresh_players(
+            player_ids=args.player_ids, older_than_days=args.older_than, limit=args.limit,
+            with_trophies=not args.no_trophies, workers=args.workers,
+        )
+        everything_failed = counts["updated"] == 0 and (counts["failed"] or counts["aborted"])
+        return 1 if everything_failed else 0
 
     if args.fullscrape:
         logger.info("⚠  --fullscrape mode: all JSON data files will be re-fetched and overwritten")
@@ -626,3 +843,8 @@ Examples:
             logger.error("Unknown league code: %s  (valid: %s)", code, list(LEAGUE_MAPPING))
             continue
         run_season(code, args.season, force=args.fullscrape)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

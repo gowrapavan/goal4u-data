@@ -9,6 +9,6 @@ now lives in workers/cf_fetcher.py; `from tm_scraper.cf_fetcher import
 fetch_html` keeps working unchanged.
 """
 
-from workers.cf_fetcher import fetch_html  # noqa: F401
+from workers.cf_fetcher import fetch_html, last_failure_reason  # noqa: F401
 
-__all__ = ["fetch_html"]
+__all__ = ["fetch_html", "last_failure_reason"]
