@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_synced": "2026-12-19T11:14:38.099642+00:00",
+    "last_synced": "2026-12-19T13:26:44.355279+00:00",
     "source": "football-data.org v4"
   },
   "data": [
@@ -20159,7 +20159,7 @@
         "winner": null
       },
       "utcDate": "2026-12-19T13:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
@@ -20192,11 +20192,11 @@
         "bench": []
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -20371,7 +20371,14 @@
       "goals": [],
       "bookings": [],
       "substitutions": [],
-      "referees": [],
+      "referees": [
+        {
+          "id": 15628,
+          "name": "Ricardo de Burgos",
+          "type": "REFEREE",
+          "nationality": "Spain"
+        }
+      ],
       "odds": {
         "homeWin": null,
         "draw": null,
