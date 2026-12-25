@@ -1,7 +1,18 @@
 # GOAL4U-DATA
 
-> Football data pipeline that collects structured match data, scrapes advanced statistics, enriches player profiles and collects live-stream links — producing normalized JSON datasets that any frontend or API can consume directly.
+Automated football data pipeline that powers [GOAL4U](https://github.com/gowrapavan/goal4u).
+Python workers on GitHub Actions collect matches, stats, player profiles and
+highlight videos, then publish them as static JSON. The frontend never calls
+the upstream APIs or sees an API key.
 
+## Highlights
+- 9 competitions, including the top five European leagues and the Champions League
+- 11 workflows (scheduled and manual), staggered to respect a shared API rate limit
+- Incremental updates: finished match stats are never fetched twice
+- Failed or empty player pages never overwrite good data
+- Video data sharded by month so no file grows without bound
+
+**Stack:** Python, GitHub Actions, curl_cffi, Playwright
 ---
 
 ## What It Does
