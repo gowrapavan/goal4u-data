@@ -1,16 +1,24 @@
 {
   "_meta": {
-    "last_synced": "2027-01-01T07:16:01.148882+00:00",
+    "last_synced": "2027-01-01T20:04:18.407034+00:00",
     "source": "YouTube Data API v3"
   },
   "data": {
     "layout": "sharded-by-month",
     "latest_file": "latest.json",
     "videos": {
-      "total": 2412,
-      "newest": "2026-12-31T20:00:10Z",
+      "total": 2413,
+      "newest": "2027-01-01T14:11:01Z",
       "oldest": "2026-01-03T10:30:12Z",
       "shards": [
+        {
+          "month": "2027-01",
+          "file": "videos/2027-01.json",
+          "count": 1,
+          "bytes": 4596,
+          "newest": "2027-01-01T14:11:01Z",
+          "oldest": "2027-01-01T14:11:01Z"
+        },
         {
           "month": "2026-12",
           "file": "videos/2026-12.json",
@@ -110,23 +118,23 @@
       ]
     },
     "shorts": {
-      "total": 19502,
-      "newest": "2027-01-01T06:01:26Z",
+      "total": 19526,
+      "newest": "2027-01-01T20:00:09Z",
       "oldest": "2026-05-09T20:15:01Z",
       "shards": [
         {
           "month": "2027-01",
           "file": "shorts/2027-01.json",
-          "count": 1,
-          "bytes": 1763,
-          "newest": "2027-01-01T06:01:26Z",
+          "count": 25,
+          "bytes": 31905,
+          "newest": "2027-01-01T20:00:09Z",
           "oldest": "2027-01-01T06:01:26Z"
         },
         {
           "month": "2026-12",
           "file": "shorts/2026-12.json",
           "count": 2385,
-          "bytes": 2756856,
+          "bytes": 2756861,
           "newest": "2026-12-31T22:45:37Z",
           "oldest": "2026-12-01T00:00:06Z"
         },
